@@ -23,6 +23,17 @@
 .lim-nav-overlay .lim-menu[data-lim-nav-state="open"],
 .lim-nav-overlay .lim-menu[data-lim-nav-state="dragging"],
 .lim-nav-overlay .lim-menu[data-lim-nav-state="closing"] {
+  pointer-events: none;
+}
+
+.lim-nav-overlay .lim-nav-backdrop.is-open {
+  pointer-events: auto;
+}
+
+.lim-nav-overlay .lim-menu[data-lim-nav-state="opening"] .lim-menu__panel,
+.lim-nav-overlay .lim-menu[data-lim-nav-state="open"] .lim-menu__panel,
+.lim-nav-overlay .lim-menu[data-lim-nav-state="dragging"] .lim-menu__panel,
+.lim-nav-overlay .lim-menu[data-lim-nav-state="closing"] .lim-menu__panel {
   pointer-events: auto;
 }
 

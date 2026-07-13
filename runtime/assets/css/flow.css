@@ -1,0 +1,76 @@
+/* flow.css — LIM Flow Engine spatial scene transitions */
+
+.flow-viewport {
+  position: relative;
+  overflow: clip;
+  min-height: 1px;
+}
+
+.flow-scene {
+  width: 100%;
+  will-change: transform, opacity;
+}
+
+.flow-scene--active {
+  position: relative;
+  z-index: 1;
+}
+
+.flow-scene--incoming {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.flow-scene--from-right {
+  opacity: 0;
+  transform: translateX(12%);
+}
+
+.flow-scene--from-left {
+  opacity: 0;
+  transform: translateX(-12%);
+}
+
+.flow-scene--outgoing.flow-scene--to-left {
+  opacity: 0;
+  transform: translateX(-10%);
+}
+
+.flow-scene--outgoing.flow-scene--to-right {
+  opacity: 0;
+  transform: translateX(10%);
+}
+
+.flow-scene--incoming.flow-scene--active,
+.flow-scene--outgoing.flow-scene--exit {
+  opacity: 1;
+  transform: translateX(0);
+  transition:
+    transform var(--flow-transition-duration, 420ms) var(--ease-standard, cubic-bezier(0.4, 0, 0.2, 1)),
+    opacity var(--flow-transition-duration, 420ms) var(--ease-standard, cubic-bezier(0.4, 0, 0.2, 1));
+}
+
+.flow-scene--outgoing.flow-scene--exit.flow-scene--to-left {
+  opacity: 0;
+  transform: translateX(-10%);
+}
+
+.flow-scene--outgoing.flow-scene--exit.flow-scene--to-right {
+  opacity: 0;
+  transform: translateX(10%);
+}
+
+html.flow-enabled [data-home-hero][hidden] {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-scene,
+  .flow-scene--incoming,
+  .flow-scene--outgoing {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

@@ -112,7 +112,6 @@
 
   function bind() {
     mount();
-    if (window.LIM && window.LIM.theme && window.LIM.theme.bind) window.LIM.theme.bind();
     document.querySelectorAll("[data-lim-theme-switch]").forEach(syncThemeSwitch);
     document.querySelectorAll("[data-language-switch]").forEach(syncLangSwitch);
 

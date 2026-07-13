@@ -1,6 +1,8 @@
 /* app.js — boot (LIM) */
 
 (function () {
+  /* Feature freeze: Flow paused until navigation stabilizes (stabilization pass). */
+  var FLOW_ENABLED = false;
   function stampVersions() {
     var stamps = document.querySelectorAll("[data-lim-version]");
     var version = (window.LIM && window.LIM.version) || "1.0";
@@ -27,7 +29,7 @@
 
   function bootModules() {
     if (window.LIM && window.LIM.switches) window.LIM.switches.bind();
-    else if (window.LIM && window.LIM.theme) window.LIM.theme.bind();
+    if (window.LIM && window.LIM.theme) window.LIM.theme.bind();
     else if (window.LIMTheme) window.LIMTheme.bind();
 
     var scrollApi = (window.LIM && window.LIM.scroll) || window.LIMScroll;
@@ -39,9 +41,18 @@
     var motionApi = (window.LIM && window.LIM.motion) || window.LIMMotion;
     if (motionApi) motionApi.init(scrollState.reduced);
 
-    if (window.LIM && window.LIM.homeHero) {
-      window.LIM.homeHero.init(scrollState.reduced);
+    var heroReady = Promise.resolve();
+    if (window.LIM && window.LIM.Hero) {
+      heroReady = Promise.resolve(
+        window.LIM.Hero.init({ reduced: scrollState.reduced })
+      );
     }
+
+    heroReady.then(function () {
+      if (window.LIM && window.LIM.homeHero) {
+        window.LIM.homeHero.init(scrollState.reduced);
+      }
+    });
 
     var libApi = (window.LIM && window.LIM.library) || window.LIMLibrary;
     if (libApi) libApi.init();
@@ -52,6 +63,10 @@
     if (window.LIM && window.LIM.chapterNav) window.LIM.chapterNav.init();
     if (window.LIM && window.LIM.aiPrompt) window.LIM.aiPrompt.init();
     if (window.LIM && window.LIM.readingRail) window.LIM.readingRail.init();
+
+    if (FLOW_ENABLED && window.LIM && window.LIM.flow) {
+      window.LIM.flow.init({ reduced: scrollState.reduced });
+    }
 
     stampVersions();
   }
@@ -81,7 +96,13 @@
       if (window.LIM && window.LIM.homeHero) {
         var reduced =
           window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        window.LIM.homeHero.init(reduced);
+        var heroReady = Promise.resolve();
+        if (window.LIM.Hero) {
+          heroReady = Promise.resolve(window.LIM.Hero.init({ reduced: reduced }));
+        }
+        heroReady.then(function () {
+          window.LIM.homeHero.init(reduced);
+        });
       }
       if (window.LIM && window.LIM.detail) window.LIM.detail.render && window.LIM.detail.render();
       stampVersions();

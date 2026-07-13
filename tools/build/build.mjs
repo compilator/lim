@@ -64,12 +64,9 @@ const junkPatterns = [
   /01_living_mountain/i,
   /02_living_mountain/i,
   /03_living_mountain/i,
-  /mountain_day/i,
-  /mountain_night/i,
   /hero-atmosphere/i,
   /day\.jpe?g$/i,
   /night\.jpe?g$/i,
-  /-layer\.webp$/i,
   /preview\.webp$/i,
   /Архив\.zip$/i,
   /main\.tsx$/i

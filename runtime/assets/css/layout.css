@@ -113,6 +113,18 @@
   color: var(--hero-muted);
 }
 
+:root[data-theme="day"] .home-header:not(.is-scrolled) .header-links a,
+:root[data-theme="light"] .home-header:not(.is-scrolled) .header-links a {
+  color: var(--text-secondary);
+}
+
+:root[data-theme="day"] .home-header:not(.is-scrolled) .header-links a:hover,
+:root[data-theme="day"] .home-header:not(.is-scrolled) .header-links a[aria-current="page"],
+:root[data-theme="light"] .home-header:not(.is-scrolled) .header-links a:hover,
+:root[data-theme="light"] .home-header:not(.is-scrolled) .header-links a[aria-current="page"] {
+  color: var(--text-primary);
+}
+
 .home-header .header-links a:hover,
 .home-header .header-links a[aria-current="page"] {
   color: var(--hero-text);

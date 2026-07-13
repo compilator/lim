@@ -755,7 +755,11 @@
     panel.addEventListener("pointercancel", onPointerCancel);
   }
 
+  var menuBound = false;
+
   function bindMenu() {
+    if (menuBound) return;
+    menuBound = true;
     ensureStyles();
     ensureOverlayRoot();
     var backdrop = ensureBackdrop();

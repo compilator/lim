@@ -27,6 +27,75 @@ function checkExists(rel) {
   console.log(`OK ${rel}`);
 }
 
+function formatKb(bytes) {
+  return Math.round(bytes / 1024) + " KB";
+}
+
+function checkLandscapeAssetBudgets() {
+  const heroDir = path.join(root, "runtime/assets/media/hero");
+  if (!fs.existsSync(heroDir)) return;
+
+  const budgets = {
+    mobile: { target: 350 * 1024, warn: 500 * 1024 },
+    tablet: { target: 650 * 1024, warn: 900 * 1024 },
+    desktop: { target: 1200 * 1024, warn: 1500 * 1024 },
+    legacy: { target: 1200 * 1024, warn: 1500 * 1024 }
+  };
+
+  const tierPattern =
+    /^mountain_(day|night)-layer-(mobile|tablet|desktop)\.webp$/i;
+  const legacyPattern = /^mountain_(day|night)-layer\.webp$/i;
+  const warnings = [];
+
+  for (const name of fs.readdirSync(heroDir)) {
+    if (!name.endsWith(".webp")) continue;
+    const full = path.join(heroDir, name);
+    const size = fs.statSync(full).size;
+    let tier = null;
+
+    const responsive = name.match(tierPattern);
+    if (responsive) {
+      tier = responsive[2].toLowerCase();
+    } else if (legacyPattern.test(name)) {
+      tier = "legacy";
+    } else {
+      continue;
+    }
+
+    const budget = budgets[tier];
+    if (size > budget.warn) {
+      warnings.push(
+        `WARN landscape asset over budget: ${name} (${formatKb(size)}, ${tier} warn > ${formatKb(budget.warn)}, target ≤ ${formatKb(budget.target)})`
+      );
+    } else if (tier !== "legacy" && size > budget.target) {
+      warnings.push(
+        `NOTE landscape asset above target: ${name} (${formatKb(size)}, ${tier} target ≤ ${formatKb(budget.target)})`
+      );
+    }
+  }
+
+  const expected = [
+    "mountain_day-layer-mobile.webp",
+    "mountain_day-layer-tablet.webp",
+    "mountain_day-layer-desktop.webp",
+    "mountain_night-layer-mobile.webp",
+    "mountain_night-layer-tablet.webp",
+    "mountain_night-layer-desktop.webp"
+  ];
+
+  const missing = expected.filter((name) => !fs.existsSync(path.join(heroDir, name)));
+  if (missing.length) {
+    warnings.push(
+      `NOTE responsive landscape files not yet in Runtime (${missing.length}/6): legacy fallback active`
+    );
+  }
+
+  if (warnings.length) {
+    console.log("\n▸ Landscape asset budgets");
+    for (const line of warnings) console.log(line);
+  }
+}
+
 console.log("=== LIM validate:mvp ===");
 
 checkExists("runtime/web/index.html");
@@ -40,6 +109,8 @@ checkExists("shared/i18n/en.json");
 checkExists("shared/i18n/ru.json");
 checkExists("shared/i18n/catalog.json");
 checkExists("shared/logo/favicon.svg");
+
+checkLandscapeAssetBudgets();
 
 run("node", ["tools/qa/check-i18n.mjs"]);
 run("node", ["tools/qa/check-links.mjs"]);
@@ -69,9 +140,12 @@ function walk(dir, acc = []) {
   return acc;
 }
 
-const bad = walk(path.join(root, "dist")).filter((f) =>
-  /mountain|living_mountain|hero-atmosphere|\.psd$|main\.tsx|\/src\//i.test(f)
-);
+const allowedHeroLayers =
+  /assets\/media\/hero\/mountain_(day|night)-layer(-(mobile|tablet|desktop))?\.webp$/i;
+const bad = walk(path.join(root, "dist")).filter((f) => {
+  if (allowedHeroLayers.test(f)) return false;
+  return /living_mountain|hero-atmosphere|\.psd$|main\.tsx|\/src\//i.test(f);
+});
 if (bad.length) {
   console.error("Forbidden artifacts in dist:", bad.map((f) => path.relative(root, f)).join(", "));
   process.exit(1);

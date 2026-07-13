@@ -90,6 +90,10 @@ Only the Active Screen changes.
 Navigation is semantic: `push` · `pop` · `replace` · `modal` · `sheet`.
 No random fade animations.
 
+**Spatial law:** The LIM interface does not open pages — it moves the user between scenes in a single space.
+Direction follows chapter index (left/right), not URL shape.
+Runtime MVP: `runtime/assets/js/flow/` — documentation chapters only; Interface Library stays full document navigation until graduated.
+
 ### 3. Motion communicates structure
 Motion explains structure.
 The user always knows: where they entered, where they came from, where they return.

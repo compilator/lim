@@ -39,6 +39,7 @@
 
   function apply(theme) {
     theme = normalize(theme) || "day";
+    var prev = normalize(document.documentElement.getAttribute("data-theme"));
     document.documentElement.setAttribute("data-theme", theme);
     document.documentElement.dataset.theme = theme;
     var dark = theme === "night";
@@ -51,11 +52,20 @@
       localStorage.setItem(KEY, theme);
       localStorage.removeItem(LEGACY);
     } catch (e) {}
+    if (prev === theme) return;
     if (window.LIM && window.LIM.homeHero) window.LIM.homeHero.sync();
     window.dispatchEvent(new CustomEvent("lim:themechange", { detail: { theme: theme } }));
   }
 
   apply(getPreferred());
+
+  function onThemeClick(e) {
+    var btn = e.target.closest("[data-theme-toggle]");
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    apply(api().get() === "night" ? "day" : "night");
+  }
 
   function api() {
     return {
@@ -69,19 +79,7 @@
       bind: function () {
         if (bound) return;
         bound = true;
-        document.addEventListener("click", function (e) {
-          var btn = e.target.closest("[data-theme-toggle]");
-          if (!btn) return;
-          api().toggle();
-        });
-        document.addEventListener("keydown", function (e) {
-          var btn = e.target.closest("[data-theme-toggle]");
-          if (!btn) return;
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            api().toggle();
-          }
-        });
+        document.addEventListener("click", onThemeClick, true);
       }
     };
   }

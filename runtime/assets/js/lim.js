@@ -292,5 +292,14 @@
     return chapter;
   };
 
+  /** Documentation flow scope — Interface Library excluded from spatial MVP. */
+  LIM.flowScopeSlugs = LIM.chapters
+    .filter(function (ch) {
+      return ch.slug !== "library";
+    })
+    .map(function (ch) {
+      return ch.slug;
+    });
+
   global.LIM = LIM;
 })(typeof window !== "undefined" ? window : globalThis);

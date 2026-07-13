@@ -20,6 +20,19 @@
   background: linear-gradient(135deg, rgba(220, 233, 255, 0.35) 0%, rgba(244, 247, 251, 0.2) 100%);
 }
 
+:root[data-theme="day"] .home-header:not(.is-scrolled) .lim-switch--lang,
+:root[data-theme="day"] .home-header:not(.is-scrolled) .lim-switch--theme,
+:root[data-theme="light"] .home-header:not(.is-scrolled) .lim-switch--lang,
+:root[data-theme="light"] .home-header:not(.is-scrolled) .lim-switch--theme {
+  border-color: var(--border);
+  background: var(--surface-subtle);
+}
+
+:root[data-theme="day"] .home-header:not(.is-scrolled) .lim-switch--theme,
+:root[data-theme="light"] .home-header:not(.is-scrolled) .lim-switch--theme {
+  background: linear-gradient(135deg, #dce9ff 0%, #f4f7fb 100%);
+}
+
 .home-header.is-scrolled .lim-switch--lang,
 .home-header.is-scrolled .lim-switch--theme {
   border-color: var(--border);

@@ -55,8 +55,15 @@
 .lim-menu[data-lim-nav-state="dragging"],
 .lim-menu[data-lim-nav-state="closing"] {
   z-index: 10015;
-  pointer-events: auto;
+  pointer-events: none;
   visibility: visible;
+}
+
+.lim-menu[data-lim-nav-state="opening"] .lim-menu__panel,
+.lim-menu[data-lim-nav-state="open"] .lim-menu__panel,
+.lim-menu[data-lim-nav-state="dragging"] .lim-menu__panel,
+.lim-menu[data-lim-nav-state="closing"] .lim-menu__panel {
+  pointer-events: auto;
 }
 
 .lim-menu__panel {
@@ -394,6 +401,29 @@
 .lim-nav-card.is-active .lim-nav-card__meta,
 .lim-nav-card[aria-current="page"] .lim-nav-card__meta {
   color: color-mix(in srgb, #fff 72%, transparent);
+}
+
+[data-theme="day"] .lim-nav-card.is-active,
+[data-theme="day"] .lim-nav-card[aria-current="page"],
+[data-theme="light"] .lim-nav-card.is-active,
+[data-theme="light"] .lim-nav-card[aria-current="page"] {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+[data-theme="day"] .lim-nav-card.is-active .lim-nav-card__icon,
+[data-theme="day"] .lim-nav-card[aria-current="page"] .lim-nav-card__icon,
+[data-theme="light"] .lim-nav-card.is-active .lim-nav-card__icon,
+[data-theme="light"] .lim-nav-card[aria-current="page"] .lim-nav-card__icon {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  color: var(--accent-strong);
+}
+
+[data-theme="day"] .lim-nav-card.is-active .lim-nav-card__meta,
+[data-theme="day"] .lim-nav-card[aria-current="page"] .lim-nav-card__meta,
+[data-theme="light"] .lim-nav-card.is-active .lim-nav-card__meta,
+[data-theme="light"] .lim-nav-card[aria-current="page"] .lim-nav-card__meta {
+  color: var(--text-secondary);
 }
 
 .lim-nav-card__action {

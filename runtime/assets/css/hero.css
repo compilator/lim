@@ -1,0 +1,153 @@
+/* hero.css — Environment Hero layers (sky canvas + mountain alpha) */
+
+:root {
+  --hero-env-transition-duration: var(--theme-transition-duration, 1800ms);
+  --hero-env-transition-easing: var(--theme-transition-easing, cubic-bezier(0.65, 0, 0.35, 1));
+  --hero-landscape-reveal-duration: 500ms;
+}
+
+.lim-hero-env {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.lim-hero-env__sky {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+/* ——— Sky layers ——— */
+.lim-hero-env__sky-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity var(--hero-env-transition-duration) var(--hero-env-transition-easing);
+}
+
+.lim-hero-env__sky-canvas.is-current {
+  opacity: 1;
+  z-index: 2;
+}
+
+.lim-hero-env__sky-canvas.is-beneath {
+  opacity: 1;
+  z-index: 1;
+  transition: none;
+}
+
+.lim-hero-env__sky-canvas.is-exiting {
+  opacity: 1;
+  z-index: 3;
+}
+
+.lim-hero-env__sky-canvas.is-exiting.is-fading {
+  opacity: 0;
+}
+
+/* ——— Mountain layers ——— */
+.lim-hero-env__mountains {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.lim-hero-env__mountain {
+  --hero-mountain-peak-y: 0.214;
+  --hero-mountain-lift: 0px;
+  --hero-mountain-anchor: 25%;
+  position: absolute;
+  left: 50%;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center top;
+  z-index: 1;
+  opacity: 0;
+  transition: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.lim-hero-env__mountain.is-loaded {
+  transition: opacity var(--hero-landscape-reveal-duration) var(--ease-standard);
+}
+
+.lim-hero-env__mountain.is-loaded.is-current,
+.lim-hero-env__mountain.is-loaded.is-beneath {
+  opacity: 1;
+}
+
+.lim-hero-env__mountain.is-loaded.is-exiting {
+  opacity: 1;
+  z-index: 3;
+  transition: opacity var(--hero-env-transition-duration) var(--hero-env-transition-easing);
+}
+
+.lim-hero-env__mountain.is-loaded.is-exiting.is-fading {
+  opacity: 0;
+}
+
+.lim-hero-env__mountain.is-error {
+  opacity: 0;
+}
+
+/* Desktop — peak above hero title, anchored from image top */
+@media (min-width: 768px) {
+  .lim-hero-env__mountain {
+    top: var(--hero-mountain-anchor);
+    bottom: auto;
+    max-width: none;
+    transform: translate(
+      -50%,
+      calc(var(--hero-mountain-peak-y) * -100% - var(--hero-mountain-lift))
+    );
+  }
+}
+
+/* Mobile — forest anchored to bottom */
+@media (max-width: 767px) {
+  .lim-hero-env__mountain {
+    top: auto;
+    bottom: 0;
+    min-height: 52%;
+    max-height: 92%;
+    object-fit: cover;
+    object-position: center bottom;
+    transform: translateX(-50%);
+  }
+}
+
+/* Loading states (see hero-landscape.js) */
+.lim-hero-env.is-loading-landscape .lim-hero-env__mountain {
+  opacity: 0;
+}
+
+/* Canvas replaces CSS scene only when painting */
+.home-hero--environment-canvas .home-hero__scene {
+  background: transparent;
+  transition:
+    background var(--hero-env-transition-duration) var(--hero-env-transition-easing),
+    filter var(--hero-env-transition-duration) var(--hero-env-transition-easing);
+}
+
+.home-hero--environment-mountains:not(.home-hero--environment-canvas) .home-hero__scene {
+  transition:
+    background var(--hero-env-transition-duration) var(--hero-env-transition-easing),
+    filter var(--hero-env-transition-duration) var(--hero-env-transition-easing);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lim-hero-env__sky-canvas,
+  .lim-hero-env__mountain {
+    transition-duration: 1ms !important;
+  }
+}

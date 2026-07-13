@@ -205,6 +205,15 @@
   async function mountSlides() {
     if (!hero || !mediaRoot) return;
 
+    if (window.LIM && window.LIM.Hero && window.LIM.Hero.isActive()) {
+      hero.classList.add("home-hero--media-fallback");
+      hero.classList.remove("has-media");
+      if (mediaRoot) mediaRoot.hidden = true;
+      if (controlsRoot) controlsRoot.hidden = true;
+      clearTimer();
+      return;
+    }
+
     slides = (window.LIM && window.LIM.heroSlides) || [];
     settings = Object.assign(settings, (window.LIM && window.LIM.heroSlideSettings) || {});
 
