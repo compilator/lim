@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Legacy / backup sources (not part of MVP)
+Disallow: /spatial_interface_language.html
+Disallow: /spatial_interface_language_static_backup.html
+Disallow: /src/
+Disallow: /scripts/
+Disallow: /node_modules/
+
+Sitemap: https://design.iprompter.ru/sitemap.xml

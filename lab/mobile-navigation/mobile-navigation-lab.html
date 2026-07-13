@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="pages.mobileNavLab.titleDoc">Mobile Navigation Lab — Layered Interface Method</title>
+  <meta property="og:url" content="https://design.iprompter.ru/pages/mobile-navigation-lab.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://design.iprompter.ru/pages/mobile-navigation-lab.html">
+  <link rel="icon" href="../../shared/logo/favicon.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="../../shared/logo/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="" data-i18n="pages.mobileNavLab.titleDoc" data-i18n-attr="content">
+  <meta property="og:description" content="" data-i18n="pages.mobileNavLab.description" data-i18n-attr="content">
+  <meta name="description" content="" data-i18n="pages.mobileNavLab.description" data-i18n-attr="content">
+  <meta name="robots" content="noindex,follow">
+  <script>
+  try {
+    var t = localStorage.getItem("lim-theme");
+    if (t === "night" || t === "dark") document.documentElement.setAttribute("data-theme", "night");
+    else if (t === "day" || t === "light") document.documentElement.setAttribute("data-theme", "day");
+    else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.setAttribute("data-theme", "night");
+    else document.documentElement.setAttribute("data-theme", "day");
+    var lang = localStorage.getItem("lim-language");
+    if (lang === "ru" || lang === "en") document.documentElement.setAttribute("lang", lang);
+  } catch (e) { document.documentElement.setAttribute("data-theme", "day"); }
+  </script>
+  <link rel="stylesheet" href="../../shared/tokens/tokens.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/typography.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/base.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/layout.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/components.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/motion.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/pages.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/docs-chapter.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/switches.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/logo.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/menu.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/lim-navigation.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/utilities.css">
+  <link rel="stylesheet" href="../../runtime/assets/css/reading-rail.css">
+  <link rel="stylesheet" href="./mobile-navigation-lab.css">
+</head>
+<body data-chapter="introduction" data-mobile-nav-lab>
+<a class="u-skip-link" href="#intro" data-i18n="navigation.skipToContent">Skip to content</a>
+<div class="progress" data-progress aria-hidden="true"></div>
+
+<header class="site-header" data-site-header>
+  <div class="site-header__inner">
+    <div class="site-header__lead">
+      <a href="../../runtime/web/index.html" class="brand lim-logo" aria-label="LIM — Layered Interface Method" data-i18n-aria="meta.siteName">
+        <svg viewBox="560 155 900 370" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <path class="lim-logo__letter" d="M610 246 C614.971 246 619 250.029 619 255 V404 C619 404.331 618.98 404.658 618.945 404.98 C618.964 404.987 618.982 404.994 619 405 C619 408 618.697 415.197 624 420.5 C627 423.5 635 427 642.5 427 H823 C827.971 427 832 431.029 832 436 V445 H642 C641.896 445 641.793 444.995 641.689 444.991 C627.981 444.821 614.865 440.345 608 432.5 C601.875 425.5 601 413 601 405.5 C601 405.313 601.019 405.138 601.053 404.972 C601.018 404.652 601 404.328 601 404 V246 H610Z" fill="currentColor"/>
+          <path class="lim-logo__cursor lim-logo__cursor--rest" d="M935 246 C939.971 246 944 250.029 944 255 V436 C944 440.971 939.971 445 935 445 H926 V246 H935Z" fill="currentColor"/>
+          <path class="lim-logo__cursor lim-logo__cursor--active" d="M935 193 C939.971 193 944 197.029 944 202 V486 C944 490.971 939.971 495 935 495 H926 V193 H935Z" fill="currentColor"/>
+          <path class="lim-logo__letter" d="M1355.32 246.02 C1355.72 245.993 1356.13 245.993 1356.53 246.02 H1367 C1371.97 246.02 1376 250.05 1376 255.02 V435 C1376 439.97 1371.97 444 1367 444 H1358 V265.772 L1223.52 410.168 C1220.16 413.773 1214.52 413.973 1210.91 410.616 L1210.23 409.979 C1210.11 409.881 1210 409.779 1209.88 409.674 L1206.23 406.257 L1204.32 404.483 L1204.33 404.478 L1067 276.063 V435.02 C1067 439.991 1062.97 444.02 1058 444.02 H1049 V246.02 H1058 C1061.1 246.02 1063.83 247.588 1065.45 249.972 L1216.65 391.361 L1349.39 248.839 C1349.62 248.595 1349.86 248.367 1350.1 248.154 L1352 246.02 H1355.32Z" fill="currentColor"/>
+          <text class="lim-logo__version" x="1392" y="238">1.0</text>
+        </svg>
+      </a>
+    </div>
+    <nav class="header-links header-links--center" aria-label="Primary" data-i18n-aria="navigation.primary">
+      <a href="../../runtime/web/index.html" data-i18n="navigation.overview">Overview</a>
+      <a href="../../runtime/web/documentation.html" data-i18n="navigation.documentation">Documentation</a>
+      <a href="../../runtime/web/interface-library.html" data-i18n="navigation.libraryShort">Library</a>
+      <a href="../../runtime/web/pages/research.html" class="is-research">
+        <span data-i18n="navigation.research">Research</span>
+        <span class="header-badge header-badge--progress" data-i18n="research.badge">In Progress</span>
+      </a>
+    </nav>
+    <div class="site-header__actions">
+      <span data-lim-lang-switch class="lim-switches lim-switches--lang"></span>
+      <span data-lim-theme-switch-slot class="lim-switches lim-switches--theme"></span>
+      <button type="button" class="lim-menu-btn" data-nav-toggle aria-controls="lim-menu" aria-expanded="false" data-i18n-aria="navigation.openNav" aria-label="Open navigation"></button>
+    </div>
+  </div>
+</header>
+
+<div class="docs-backdrop" data-nav-backdrop></div>
+<div class="docs">
+  <aside class="docs-nav" data-docs-nav aria-label="Documentation">
+    <p class="docs-nav__title" data-i18n="navigation.docsTitle">Documentation</p>
+    <ul class="docs-nav__list">
+      <li><a href="../../runtime/web/index.html" data-i18n="navigation.overview">Overview</a></li>
+      <li><a href="../../runtime/web/documentation.html" data-i18n="navigation.guidelines">Guidelines</a></li>
+      <li><a href="../../runtime/web/interface-library.html" data-i18n="navigation.library">Interface Library</a></li>
+      <li><a href="../../runtime/web/pages/research.html" data-i18n="navigation.research">Research</a></li>
+      <li><a href="../../runtime/web/pages/motion-language.html" data-i18n="navigation.motion">Motion</a></li>
+      <li><a href="../../runtime/web/pages/human-adaptive.html" data-i18n="navigation.humanAdaptive">Human Adaptive</a></li>
+      <li><a href="../../runtime/web/pages/patterns.html" data-i18n="navigation.patterns">Patterns</a></li>
+      <li><a href="../../runtime/web/pages/playground.html" data-i18n="navigation.playground">Playground</a></li>
+      <li><a href="../../runtime/web/pages/prompts.html" data-i18n="navigation.prompts">Prompts</a></li>
+    </ul>
+    <div class="docs-nav__divider" aria-hidden="true"></div>
+    <ul class="docs-nav__list">
+      <li><a href="../../runtime/web/pages/philosophy.html" data-i18n="navigation.philosophy">Philosophy</a></li>
+      <li><a href="../../runtime/web/pages/visual-language.html" data-i18n="navigation.foundations">Foundations</a></li>
+      <li><a href="../../runtime/web/pages/about.html" data-i18n="navigation.about">About</a></li>
+      <li><a href="./mobile-navigation-lab.html" aria-current="page" data-i18n="mobileNav.badge">Mobile Navigation Lab</a></li>
+      <li><a href="./mobile-navigation-lab-b.html" data-i18n="mobileNav.labB">Lab B · Human Adaptive</a></li>
+    </ul>
+  </aside>
+
+  <main class="docs-main" data-toc-root data-reading-root id="intro">
+    <header class="page-hero reveal">
+      <p class="mobile-lab-badge" data-i18n="mobileNav.badge">Mobile Navigation Lab</p>
+      <p class="page-hero__eyebrow" data-i18n="navigation.overview">Overview</p>
+      <h1 data-i18n="pages.mobileNavLab.title">Overview — Mobile Navigation Lab</h1>
+      <p class="page-hero__lead" data-i18n="pages.mobileNavLab.lead">Same documentation content with an experimental mobile navigation model.</p>
+    </header>
+
+    <aside class="mobile-lab-warning reveal" role="note">
+      <p class="mobile-lab-warning__eyebrow" data-i18n="mobileNav.warningEyebrow">Experimental</p>
+      <p data-i18n="mobileNav.warning">Experimental interface. Navigation hypotheses are being tested.</p>
+      <p style="margin-top:12px"><a href="./mobile-navigation-lab-b.html" data-i18n="mobileNav.labB">Lab B · Human Adaptive</a></p>
+    </aside>
+
+    <section class="section reveal">
+      <h2 id="what" data-i18n="docs.whatTitle">What it is</h2>
+      <p data-i18n="docs.whatBody">An authorial visual language for sites, products, and digital presentations. It combines large typography, space, strict hierarchy, and controlled motion.</p>
+    </section>
+
+    <section class="section reveal">
+      <h2 id="difference" data-i18n="home.diffTitle">Not only responsive</h2>
+      <p data-i18n="home.diffBody">Responsive adapts to the screen. LIM adapts to the human, the input, and the surrounding context — while keeping hierarchy calm.</p>
+    </section>
+
+    <section class="section reveal">
+      <h2 id="philosophy" data-i18n="mobileNav.secPhilosophy">Philosophy</h2>
+      <div data-lang-en>
+        <p>Meaning before decoration. Focus, air, and quiet confidence keep product interfaces durable under pressure.</p>
+      </div>
+      <div data-lang-ru hidden>
+        <p>Смысл раньше декора. Фокус, воздух и спокойная уверенность удерживают интерфейс устойчивым под нагрузкой.</p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2 id="foundations" data-i18n="mobileNav.secFoundations">Foundations</h2>
+      <div data-lang-en>
+        <p>Tokens for type, color, space, and geometry form a shared structural language across chapters and patterns.</p>
+      </div>
+      <div data-lang-ru hidden>
+        <p>Токены типографики, цвета, пространства и геометрии задают общий структурный язык для глав и паттернов.</p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2 id="motion" data-i18n="mobileNav.secMotion">Motion</h2>
+      <div data-lang-en>
+        <p>Motion explains state. Prefer opacity and transform, short durations, and reduced-motion support.</p>
+      </div>
+      <div data-lang-ru hidden>
+        <p>Движение объясняет состояние. Предпочитайте opacity и transform, короткие длительности и поддержку reduced-motion.</p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2 id="adaptive" data-i18n="mobileNav.secAdaptive">Human Adaptive</h2>
+      <div data-lang-en>
+        <p>Design for humans, input, reach, attention, and context — not viewports alone. Behavioral equivalence keeps intent intact across devices.</p>
+      </div>
+      <div data-lang-ru hidden>
+        <p>Проектируйте для человека, ввода, досягаемости, внимания и контекста — не только для viewport. Поведенческая эквивалентность сохраняет намерение на разных устройствах.</p>
+      </div>
+    </section>
+
+    <section class="section reveal" id="map">
+      <h2 id="product-map" data-i18n="home.mapTitle">Where to go next</h2>
+      <p data-i18n="home.mapLead">MVP is ready: guidelines, library, motion, human adaptive interaction, and fifteen premium patterns.</p>
+      <div class="reference-grid home-map">
+        <a class="reference" href="../../runtime/web/documentation.html">
+          <div class="reference__meta" data-i18n="status.ready">Ready</div>
+          <h3 data-i18n="home.cardGuidelines">Guidelines</h3>
+          <p data-i18n="home.cardGuidelinesDesc">Method map, foundations, and chapter index.</p>
+        </a>
+        <a class="reference" href="../../runtime/web/interface-library.html">
+          <div class="reference__meta" data-i18n="status.ready">Ready</div>
+          <h3 data-i18n="home.cardLibrary">Interface Library</h3>
+          <p data-i18n="home.cardLibraryDesc">177 patterns with honest Ready / Preview / Planned statuses.</p>
+        </a>
+        <a class="reference" href="../../runtime/web/pages/motion-language.html">
+          <div class="reference__meta" data-i18n="status.ready">Ready</div>
+          <h3 data-i18n="home.cardMotion">Motion Language</h3>
+          <p data-i18n="home.cardMotionDesc">Motion that explains state — labs included.</p>
+        </a>
+        <a class="reference" href="../../runtime/web/pages/human-adaptive.html">
+          <div class="reference__meta" data-i18n="status.ready">Ready</div>
+          <h3 data-i18n="home.cardHuman">Human Adaptive</h3>
+          <p data-i18n="home.cardHumanDesc">Reach, attention, input-native design, haptics.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2 id="apply" data-i18n="mobileNav.secApply">How to apply</h2>
+      <div data-lang-en>
+        <p>Use this lab only as a navigation hypothesis. Production documentation keeps the current desktop IA until the model is validated.</p>
+      </div>
+      <div data-lang-ru hidden>
+        <p>Используйте эту лабораторию только как гипотезу навигации. Production-документация сохраняет текущую desktop IA до валидации модели.</p>
+      </div>
+    </section>
+
+    <div data-ai-prompt="introduction"></div>
+    <div data-chapter-nav="introduction"></div>
+  </main>
+
+  <aside class="docs-toc" aria-label="On this page">
+    <p class="docs-toc__title" data-i18n="navigation.onThisPage">On This Page</p>
+    <ul class="docs-toc__list" data-toc-list></ul>
+  </aside>
+</div>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span data-lim-version>Layered Interface Method v1.0 · Interface Library v0.1</span>
+    <span>Alexander Lim · 2026</span>
+  </div>
+</footer>
+
+<script src="../../runtime/assets/js/lim.js"></script>
+<script src="../../runtime/assets/js/i18n.js"></script>
+<script src="../../runtime/assets/js/theme.js"></script>
+<script src="../../runtime/assets/js/switches.js"></script>
+<script src="../../runtime/assets/js/navigation.js"></script>
+<script src="../../runtime/assets/js/scroll.js"></script>
+<script src="../../runtime/assets/js/motion.js"></script>
+<script src="../../runtime/assets/js/chapter-nav.js"></script>
+<script src="../../runtime/assets/js/ai-prompt.js"></script>
+<script src="../../runtime/assets/js/reading-rail.js"></script>
+<script src="./mobile-navigation-lab.js"></script>
+<script src="../../runtime/assets/js/app.js"></script>
+</body>
+</html>

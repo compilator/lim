@@ -1,0 +1,17 @@
+{
+  "name": "layered-interface-method",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build/build.mjs",
+    "build:production": "node tools/build/build-production.mjs",
+    "analyze": "node tools/analyze/analyze-build.mjs",
+    "preview": "npx --yes serve dist -l 4173",
+    "i18n:qa": "node tools/qa/i18n-qa.mjs",
+    "check:i18n": "node tools/qa/check-i18n.mjs",
+    "check:links": "node tools/qa/check-links.mjs",
+    "validate:mvp": "node tools/qa/validate-mvp.mjs",
+    "lighthouse": "node tools/analyze/lighthouse-run.mjs"
+  }
+}

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="pages.caseStudies.titleDoc">Case Studies — Layered Interface Method</title>
+  <meta property="og:url" content="https://design.iprompter.ru/pages/case-studies.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://design.iprompter.ru/pages/case-studies.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="" data-i18n="pages.caseStudies.titleDoc" data-i18n-attr="content">
+  <meta property="og:description" content="" data-i18n="pages.caseStudies.description" data-i18n-attr="content">
+  <meta name="description" content="" data-i18n="pages.caseStudies.description" data-i18n-attr="content">
+  <script>
+  try {
+    var t = localStorage.getItem("lim-theme");
+    if (!t) {
+      var legacy = localStorage.getItem("sil-theme");
+      if (legacy === "dark" || legacy === "light") {
+        t = legacy;
+        try { localStorage.setItem("lim-theme", legacy); localStorage.removeItem("sil-theme"); } catch (e2) {}
+      }
+    } else {
+      try { localStorage.removeItem("sil-theme"); } catch (e3) {}
+    }
+    if (t === "night" || t === "dark") document.documentElement.setAttribute("data-theme", "night");
+    else if (t === "day" || t === "light") document.documentElement.setAttribute("data-theme", "day");
+    else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.setAttribute("data-theme", "night");
+    else document.documentElement.setAttribute("data-theme", "day");
+    var lang = localStorage.getItem("lim-language");
+    if (lang === "ru" || lang === "en") document.documentElement.setAttribute("lang", lang);
+  } catch (e) { document.documentElement.setAttribute("data-theme", "day"); }
+  </script>
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/typography.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/motion.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/docs-chapter.css">
+  <link rel="stylesheet" href="../assets/css/switches.css">
+  <link rel="stylesheet" href="../assets/css/logo.css">
+  <link rel="stylesheet" href="../assets/css/menu.css">
+  <link rel="stylesheet" href="../assets/css/lim-navigation.css">
+
+  <link rel="stylesheet" href="../assets/css/utilities.css">
+  <link rel="stylesheet" href="../assets/css/reading-rail.css">
+</head>
+<body data-chapter="case-studies">
+<div class="progress" data-progress aria-hidden="true"></div>
+<header class="site-header" data-site-header>
+  <div class="site-header__inner">
+    <div class="site-header__lead">
+      <a href="../index.html" class="brand lim-logo" aria-label="LIM — Layered Interface Method" data-i18n-aria="meta.siteName">
+        <svg viewBox="560 155 900 370" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <path class="lim-logo__letter" d="M610 246 C614.971 246 619 250.029 619 255 V404 C619 404.331 618.98 404.658 618.945 404.98 C618.964 404.987 618.982 404.994 619 405 C619 408 618.697 415.197 624 420.5 C627 423.5 635 427 642.5 427 H823 C827.971 427 832 431.029 832 436 V445 H642 C641.896 445 641.793 444.995 641.689 444.991 C627.981 444.821 614.865 440.345 608 432.5 C601.875 425.5 601 413 601 405.5 C601 405.313 601.019 405.138 601.053 404.972 C601.018 404.652 601 404.328 601 404 V246 H610Z" fill="currentColor"/>
+    <path class="lim-logo__cursor lim-logo__cursor--rest" d="M935 246 C939.971 246 944 250.029 944 255 V436 C944 440.971 939.971 445 935 445 H926 V246 H935Z" fill="currentColor"/>
+    <path class="lim-logo__cursor lim-logo__cursor--active" d="M935 193 C939.971 193 944 197.029 944 202 V486 C944 490.971 939.971 495 935 495 H926 V193 H935Z" fill="currentColor"/>
+    <path class="lim-logo__letter" d="M1355.32 246.02 C1355.72 245.993 1356.13 245.993 1356.53 246.02 H1367 C1371.97 246.02 1376 250.05 1376 255.02 V435 C1376 439.97 1371.97 444 1367 444 H1358 V265.772 L1223.52 410.168 C1220.16 413.773 1214.52 413.973 1210.91 410.616 L1210.23 409.979 C1210.11 409.881 1210 409.779 1209.88 409.674 L1206.23 406.257 L1204.32 404.483 L1204.33 404.478 L1067 276.063 V435.02 C1067 439.991 1062.97 444.02 1058 444.02 H1049 V246.02 H1058 C1061.1 246.02 1063.83 247.588 1065.45 249.972 L1216.65 391.361 L1349.39 248.839 C1349.62 248.595 1349.86 248.367 1350.1 248.154 L1352 246.02 H1355.32Z" fill="currentColor"/>
+    <text class="lim-logo__version" x="1392" y="238">1.0</text>
+  </svg>
+      </a>
+</div>
+    <nav class="header-links header-links--center" aria-label="Primary" data-i18n-aria="navigation.primary">
+      <a href="../index.html" data-i18n="navigation.overview">Overview</a>
+      <a href="../documentation.html" data-i18n="navigation.documentation">Documentation</a>
+      <a href="../interface-library.html" data-i18n="navigation.libraryShort">Library</a>
+      <a href="../pages/research.html" class="is-research">
+        <span data-i18n="navigation.research">Research</span>
+        <span class="header-badge header-badge--progress" data-i18n="research.badge">In Progress</span>
+      </a>
+    </nav>
+    <div class="site-header__actions">
+      <span data-lim-lang-switch class="lim-switches lim-switches--lang"></span>
+      <span data-lim-theme-switch-slot class="lim-switches lim-switches--theme"></span>
+          <button type="button" class="lim-menu-btn" data-nav-toggle aria-controls="lim-menu" aria-expanded="false" data-i18n-aria="navigation.openNav" aria-label="Open navigation"></button>
+    </div>
+  </div>
+</header>
+<div class="docs-backdrop" data-nav-backdrop></div>
+<div class="docs">
+<aside class="docs-nav" data-docs-nav aria-label="Documentation">
+  <p class="docs-nav__title" data-i18n="navigation.docsTitle">Documentation</p>
+  <ul class="docs-nav__list">
+    <li><a href="../index.html" data-i18n="navigation.overview">Overview</a></li>
+    <li><a href="../documentation.html" data-i18n="navigation.guidelines">Guidelines</a></li>
+    <li><a href="../interface-library.html" data-i18n="navigation.library">Interface Library</a></li>
+    <li><a href="../pages/research.html" data-i18n="navigation.research">Research</a></li>
+    <li><a href="../pages/philosophy.html" data-i18n="navigation.philosophy">Philosophy</a></li>
+    <li><a href="../pages/human-adaptive.html" data-i18n="navigation.humanAdaptive">Human Adaptive</a></li>
+    <li><a href="../pages/visual-language.html" data-i18n="navigation.foundations">Foundations</a></li>
+    <li><a href="../pages/typography.html" data-i18n="navigation.typography">Typography</a></li>
+    <li><a href="../pages/motion-language.html" data-i18n="navigation.motion">Motion</a></li>
+    <li><a href="../pages/components.html" data-i18n="navigation.components">Components</a></li>
+    <li><a href="../pages/patterns.html" data-i18n="navigation.patterns">Patterns</a></li>
+    <li><a href="../pages/case-studies.html" aria-current="page" data-i18n="navigation.caseStudies">Case Studies</a></li>
+    <li><a href="../pages/playground.html" data-i18n="navigation.playground">Playground</a></li>
+    <li><a href="../pages/prompts.html" data-i18n="navigation.prompts">Prompts</a></li>
+  </ul>
+  <div class="docs-nav__divider" aria-hidden="true"></div>
+  <ul class="docs-nav__list">
+    <li><a href="../pages/about.html" data-i18n="navigation.about">About</a></li>
+  </ul>
+</aside>
+
+<main class="docs-main" data-toc-root data-reading-root>
+  <header class="page-hero reveal">
+    <p class="page-hero__eyebrow" data-i18n="pages.caseStudies.eyebrow">Case Studies</p>
+    <h1 data-i18n="pages.caseStudies.title">Case Studies</h1>
+    <p class="page-hero__lead" data-i18n="pages.caseStudies.lead">How LIM decisions shape product perception.</p>
+  </header>
+
+<div data-lang-en>
+    <div class="callout"><div class="callout__body"><span class="callout__title" data-i18n="status.planned">Planned</span><p>This chapter is on the roadmap. For MVP use Guidelines, Motion, Human Adaptive, and the Interface Library.</p></div></div>
+
+    <section class="section reveal">
+      <h2 id="introduction">Introduction</h2>
+      <p>Case studies show how Layered Interface Method decisions shape product perception: clearer hierarchy, quieter motion, and stronger primary action.</p>
+    </section>
+    <section class="section reveal">
+      <h2 id="method">Method</h2>
+      <p>Compare before and after on hierarchy, density, and feedback. Measure whether users find the next step faster and with less visual noise.</p>
+    </section>
+  </div>
+  <div data-lang-ru hidden>
+    <div class="callout"><div class="callout__body"><span class="callout__title" data-i18n="status.planned">Запланировано</span><p>Эта глава в дорожной карте. Для MVP используйте Руководство, Движение, Адаптацию к человеку и Библиотеку интерфейсов.</p></div></div>
+
+    <section class="section reveal">
+      <h2>Обзор</h2>
+      <p data-i18n="pages.caseStudies.lead">Lead</p>
+      <p>Эта глава входит в документацию Логики интерфейсных моделей. Полный текст на английском доступен при переключении языка. Продолжайте через Библиотеку интерфейсов и Руководство для двуязычных эталонов.</p>
+    </section>
+  </div>
+<div data-ai-prompt="case-studies" data-ai-title="Generate with LIM"></div>
+  <div data-chapter-nav="case-studies"></div>
+</main>
+<aside class="docs-toc" aria-label="On this page">
+  <p class="docs-toc__title" data-i18n="navigation.onThisPage">On This Page</p>
+  <ul class="docs-toc__list" data-toc-list></ul>
+</aside>
+</div>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span data-lim-version>Layered Interface Method v1.0 · Interface Library v0.1</span>
+    <span>Alexander Lim · 2026</span>
+  </div>
+</footer>
+  <script src="../assets/js/lim.js"></script>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/scroll.js"></script>
+  <script src="../assets/js/motion.js"></script>
+  <script src="../assets/js/chapter-nav.js"></script>
+<script src="../assets/js/ai-prompt.js"></script>
+<script src="../assets/js/switches.js"></script>
+<script src="../assets/js/reading-rail.js"></script>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

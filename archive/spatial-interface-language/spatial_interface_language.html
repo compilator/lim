@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Layered Interface Method — Interactive Design System</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+try{
+  var t=localStorage.getItem("lim-theme");
+  if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;
+  else if(window.matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.dataset.theme="dark";
+  else document.documentElement.dataset.theme="light";
+}catch(e){document.documentElement.dataset.theme="light"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <div class="brand">Alexander Lim · Design Language</div>
+    <div class="site-header__actions">
+      <nav class="navlinks" aria-label="Основная навигация">
+        <a href="#philosophy">Философия</a>
+        <a href="#system">Система</a>
+        <a href="#references">Референсы</a>
+        <a href="#prompt">Промпт</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="themeToggle" aria-label="Переключить цветовую тему" aria-pressed="false">
+        <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <circle cx="12" cy="12" r="3.6"/>
+            <path d="M12 2.8v1.8M12 19.4v1.8M2.8 12h1.8M19.4 12h1.8M5.05 5.05l1.3 1.3M17.65 17.65l1.3 1.3M18.95 5.05l-1.3 1.3M6.35 17.65l-1.3 1.3"/>
+          </svg>
+        </span>
+        <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18.2 14.1A6.9 6.9 0 0 1 9.9 5.8 7.2 7.2 0 1 0 18.2 14.1Z"/>
+          </svg>
+        </span>
+      </button>
+          <button type="button" class="lim-menu-btn" data-nav-toggle aria-controls="lim-menu" aria-expanded="false" data-i18n-aria="navigation.openNav" aria-label="Open navigation"></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Layered Interface Method">
+  <div class="hero__visual" aria-hidden="true">
+    <div class="hero__layer hero__layer--a" data-depth="0.18"><div class="hero__layer-inner"></div></div>
+    <div class="hero__layer hero__layer--b" data-depth="0.28"><div class="hero__layer-inner"></div></div>
+    <div class="hero__layer hero__layer--c" data-depth="0.42"><div class="hero__layer-inner"></div></div>
+    <div class="hero__layer hero__layer--d" data-depth="0.12"><div class="hero__layer-inner"></div></div>
+  </div>
+
+  <div class="hero__content">
+    <p class="hero__eyebrow">Authorial design system · Version 1.0</p>
+    <h1><span class="hero__lock">Layered Interface</span><br>Method.</h1>
+    <p class="hero__description">Авторская система для интерфейсов, сайтов и цифровых продуктов, объединяющая ясность, пространство, кинематографичность и точность.</p>
+  </div>
+
+  <div class="hero__footer">
+    <span>Создано 2026 · Alexander Lim </span>
+    <a class="hero__scroll" href="#philosophy">
+      <span class="hero__scroll-line" aria-hidden="true"></span>
+      Scroll to explore
+    </a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="quote reveal">Интерфейс не должен пытаться впечатлить. <span>Он должен выглядеть так, будто другого решения просто не существовало.</span></div>
+  </div>
+</section>
+
+<section class="section" id="philosophy">
+  <div class="shell">
+    <div class="section__intro reveal">
+      <h2>Философия</h2>
+      <p class="section__lead">Это не имитация одной компании и не набор модных декоративных приёмов. Это синтез универсальных принципов: убрать лишнее, выстроить иерархию, дать контенту пространство и создать ощущение точности.</p>
+      <div class="motion-note">
+        <span class="motion-dot" aria-hidden="true"></span>
+        <div>
+          <strong>Motion follows meaning.</strong>
+          <span>Движение показывает реакцию, глубину и изменение состояния. Оно никогда не становится самостоятельным содержанием.</span>
+        </div>
+      </div>
+    </div>
+
+    <ul class="philosophy-list reveal">
+      <li class="philosophy-list__item">
+        <span class="philosophy-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span>
+        Смысл прежде декора
+      </li>
+      <li class="philosophy-list__item">
+        <span class="philosophy-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span>
+        Один доминирующий фокус
+      </li>
+      <li class="philosophy-list__item">
+        <span class="philosophy-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span>
+        Воздух как полноценный материал
+      </li>
+      <li class="philosophy-list__item">
+        <span class="philosophy-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span>
+        Точность вместо визуальной суеты
+      </li>
+      <li class="philosophy-list__item">
+        <span class="philosophy-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span>
+        Продукт раскрывается как история
+      </li>
+      <li class="philosophy-list__item">
+        <span class="philosophy-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span>
+        Движение объясняет состояние
+      </li>
+      <li class="philosophy-list__item">
+        <span class="philosophy-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span>
+        Эффекты поддерживают содержание
+      </li>
+      <li class="philosophy-list__item">
+        <span class="philosophy-list__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7.5"/></svg></span>
+        Интерфейс остаётся понятным без анимации
+      </li>
+    </ul>
+
+    <div class="principles-grid">
+      <article class="principle-card principle-card--light reveal">
+        <span class="principle-card__number">01</span>
+        <div class="principle-card__content">
+          <h3>Смысл прежде декора</h3>
+          <p>Каждый элемент обязан усиливать сообщение, навигацию или эмоциональный фокус.</p>
+        </div>
+        <div class="principle-card__symbol" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="8" y="8" width="40" height="40" rx="8"/>
+            <path d="M18 36V20h8.5c4 0 6.5 2.2 6.5 5.5S30.5 31 26.5 31H18"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="principle-card principle-card--blue reveal">
+        <span class="principle-card__number">02</span>
+        <div class="principle-card__content">
+          <h3>Один главный герой</h3>
+          <p>На экране всегда существует один доминирующий объект или тезис.</p>
+        </div>
+        <div class="principle-card__symbol" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="28" cy="28" r="8"/>
+            <circle cx="28" cy="28" r="18" opacity=".45"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="principle-card principle-card--light reveal">
+        <span class="principle-card__number">03</span>
+        <div class="principle-card__content">
+          <h3>Воздух — материал</h3>
+          <p>Свободное пространство работает не меньше, чем текст, изображение или кнопка.</p>
+        </div>
+        <div class="principle-card__symbol" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="10" y="14" width="16" height="12" rx="3"/>
+            <rect x="30" y="30" width="16" height="12" rx="3"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="principle-card principle-card--blue principle-card--wide reveal">
+        <span class="principle-card__number">04</span>
+        <div class="principle-card__content">
+          <h3>Спокойная уверенность</h3>
+          <p>Премиальность не кричит. Она проявляется в пропорциях, ритме, качестве деталей и отсутствии суеты.</p>
+        </div>
+        <div class="principle-card__symbol" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <path d="M12 36c6-14 12-20 16-20s10 6 16 20"/>
+            <path d="M20 36h16"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="principle-card principle-card--light principle-card--wide reveal">
+        <span class="principle-card__number">05</span>
+        <div class="principle-card__content">
+          <h3>Продукт как история</h3>
+          <p>Первый экран создаёт желание, следующие экраны постепенно раскрывают доказательства и детали.</p>
+        </div>
+        <div class="principle-card__symbol" aria-hidden="true">
+          <svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 28h26"/>
+            <path d="M30 18l12 10-12 10"/>
+          </svg>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="card demo reveal">
+      <div class="eyebrow">Hero principle</div>
+      <div class="demo-title">Одна мысль.<br>Один объект.<br>Максимум воздуха.</div>
+      <p class="demo-copy">Крупная типографика, один кинематографичный визуальный акцент и короткий маршрут к действию.</p>
+      <div class="device" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="system">
+  <div class="shell">
+    <div class="section-head reveal">
+      <h2>Визуальная система</h2>
+      <p>Правила должны быть достаточно конкретными, чтобы агент мог принять решение без дополнительных уточнений, но не превращать каждый проект в одинаковый шаблон.</p>
+    </div>
+    <div class="grid">
+      <div class="card span6 type-demo reveal">
+        <div class="eyebrow">Typography</div>
+        <div class="display">Clarity<br>at scale.</div>
+        <div class="body">SF Pro Display, Inter или Geist. Крупные заголовки, отрицательный трекинг, короткие строки и спокойный основной текст.</div>
+      </div>
+      <div class="card span6 reveal">
+        <div class="eyebrow">Spacing rhythm</div>
+        <h3>Ритм 8 / 12 / 16 / 24 / 40 / 64 / 96</h3>
+        <p>Использовать ограниченную шкалу отступов. Близкие элементы группируются, независимые — получают заметно больше воздуха.</p>
+        <div class="spacing-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="card span12 reveal">
+        <div class="eyebrow">Color</div>
+        <h3>Монохромная основа. Один управляемый акцент.</h3>
+        <div class="palette">
+          <div class="swatch" style="background:#000;color:#fff">#000000</div>
+          <div class="swatch" style="background:#1d1d1f;color:#fff">#1D1D1F</div>
+          <div class="swatch" style="background:#86868b;color:#fff">#86868B</div>
+          <div class="swatch" style="background:#f5f5f7;color:#101114">#F5F5F7</div>
+          <div class="swatch" style="background:#1677ff;color:#fff">#1677FF</div>
+        </div>
+      </div>
+      <div class="card span4 reveal"><div class="num">06</div><h3>Геометрия</h3><p>Крупные радиусы 20–40 px, строгие оси, повторяемые пропорции и невидимая сетка.</p></div>
+      <div class="card span4 reveal"><div class="num">07</div><h3>Глубина</h3><p>Свет, полупрозрачность, мягкое размытие и слои. Не тяжёлые чёрные тени.</p></div>
+      <div class="card span4 reveal"><div class="num">08</div><h3>Изображения</h3><p>Кинематографичный масштаб, натуральный свет, чистый силуэт, никакого ощущения фотостока.</p></div>
+      <div class="card span4 reveal"><div class="num">09</div><h3>Иконки</h3><p>Простые, системные, с одинаковой толщиной линий. Без эмодзи и мультяшности.</p></div>
+      <div class="card span4 reveal"><div class="num">10</div><h3>Компоненты</h3><p>Карточки воспринимаются как физические объекты; кнопки — тактильные, но сдержанные.</p></div>
+      <div class="card span4 reveal"><div class="num">11</div><h3>Анимация</h3><p>Мягкая, инерционная, объясняет изменение состояния. Никогда не существует ради шоу.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="section-head reveal">
+      <h2>Правильная сдержанность</h2>
+      <p>Главная ошибка при попытке сделать «на уровне лучших цифровых продуктов» — заменить ясность набором модных эффектов.</p>
+    </div>
+    <div class="do-dont">
+      <div class="card good reveal">
+        <div class="label">Do</div>
+        <div class="mock"><div><strong>Simple.<br>Powerful.</strong><p>Один акцент и ясная иерархия.</p></div></div>
+      </div>
+      <div class="card bad reveal">
+        <div class="label">Avoid</div>
+        <div class="mock"><div><strong>ULTRA AI WOW</strong><p>Неон, свечение, градиенты и шум конкурируют друг с другом.</p><button type="button" tabindex="-1" aria-hidden="true">CLICK NOW!!!</button></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="section-head reveal">
+      <h2>Чего избегать</h2>
+      <p>Эти приёмы допустимы только тогда, когда они решают конкретную задачу. По умолчанию агент должен считать их запрещёнными.</p>
+    </div>
+    <div class="grid">
+      <div class="card span4 reveal"><h3>Эффекты ради эффектов</h3><p>Неон, glow, случайные частицы, бесконечный glassmorphism и агрессивный параллакс.</p></div>
+      <div class="card span4 reveal"><h3>Dribbble UI</h3><p>Красивые, но непрактичные панели, мелкий текст, декоративные графики и непонятные действия.</p></div>
+      <div class="card span4 reveal"><h3>AI-generated look</h3><p>Случайные градиенты, избыточные блики, псевдо-3D и визуал без единой арт-дирекции.</p></div>
+      <div class="card span6 reveal"><h3>Перегруженная структура</h3><p>Не пытаться показать все преимущества, кейсы, цифры и CTA на первом экране. История раскрывается последовательно.</p></div>
+      <div class="card span6 reveal"><h3>Слабая типографика</h3><p>Не использовать десять размеров, много насыщенностей, длинные строки, центрирование больших абзацев и декоративные шрифты.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell">
+    <div class="section-head reveal">
+      <h2>Контроль качества</h2>
+      <p>Перед сдачей каждый экран должен пройти этот тест. Если хотя бы два пункта не выполнены, дизайн ещё не закончен.</p>
+    </div>
+    <div class="checklist">
+      <div class="check reveal"><div><strong>Есть ли один очевидный фокус?</strong><span>Пользователь понимает, куда смотреть в первые две секунды.</span></div></div>
+      <div class="check reveal"><div><strong>Можно ли удалить ещё один элемент?</strong><span>Если смысл не пострадает — удалить.</span></div></div>
+      <div class="check reveal"><div><strong>Достаточно ли воздуха?</strong><span>Блоки не выглядят сжатыми, даже если контента много.</span></div></div>
+      <div class="check reveal"><div><strong>Работает ли экран без цвета?</strong><span>Иерархия строится размером, композицией и контрастом, а не радугой.</span></div></div>
+      <div class="check reveal"><div><strong>Есть ли ощущение продукта?</strong><span>Интерфейс выглядит спроектированным и произведённым, а не просто нарисованным.</span></div></div>
+      <div class="check reveal"><div><strong>Могло бы это существовать в продукте мирового уровня?</strong><span>Оценивать ясность, композиционный ритм, цельность и качество исполнения, а не внешнее сходство с чужим продуктом.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="references">
+  <div class="shell">
+    <div class="section-head reveal">
+      <h2>Карта вдохновения</h2>
+      <p>Это не каталог для копирования. Каждый источник показывает отдельное качество: системность, типографику, продуктовый сторителлинг, глубину, движение или редакционный ритм.</p>
+    </div>
+    <div class="refs">
+      <a class="ref source reveal" href="https://m3.material.io/" target="_blank" rel="noopener noreferrer"><div class="site">Material Design · System</div><h3>Адаптивность и компонентная логика</h3><p>Пример того, как визуальные решения превращаются в масштабируемую систему компонентов, состояний и поведения.</p><div class="url">Открыть систему</div></a>
+      <a class="ref source reveal" href="https://fluent2.microsoft.design/" target="_blank" rel="noopener noreferrer"><div class="site">Fluent 2 · System</div><h3>Свет, материалы и глубина</h3><p>Полезный источник для работы со слоями, цветом, доступностью и мягкой пространственной иерархией.</p><div class="url">Открыть систему</div></a>
+      <a class="ref deep reveal" href="https://linear.app/" target="_blank" rel="noopener noreferrer"><div class="site">Linear · Product design</div><h3>Точная продуктовая плотность</h3><p>Тёмные поверхности, выверенная иерархия, сдержанная анимация и ощущение профессионального инструмента.</p><div class="url">Открыть сайт</div></a>
+      <a class="ref deep reveal" href="https://linear.app/now/how-we-redesigned-the-linear-ui" target="_blank" rel="noopener noreferrer"><div class="site">Linear · Case study</div><h3>Системный редизайн интерфейса</h3><p>Разбор того, как цвет, контраст, компоненты и плотность объединяются в единый продуктовый язык.</p><div class="url">Открыть статью</div></a>
+      <a class="ref accent-blue reveal" href="https://vercel.com/" target="_blank" rel="noopener noreferrer"><div class="site">Vercel · Digital product</div><h3>Монохром, ритм и технологичность</h3><p>Пример сильной типографики, строгой геометрии и минимализма без потери характера.</p><div class="url">Открыть сайт</div></a>
+      <a class="ref accent-blue reveal" href="https://stripe.com/" target="_blank" rel="noopener noreferrer"><div class="site">Stripe · Product storytelling</div><h3>Сложное, объяснённое визуально</h3><p>Работа с цветом, диаграммами, глубиной и последовательным раскрытием сложного продукта.</p><div class="url">Открыть сайт</div></a>
+      <a class="ref reveal" href="https://www.framer.com/" target="_blank" rel="noopener noreferrer"><div class="site">Framer · Motion and web</div><h3>Движение как часть композиции</h3><p>Референс для мягкой анимации, переходов, интерактивных hero-сцен и выразительной веб-типографики.</p><div class="url">Открыть сайт</div></a>
+      <a class="ref reveal" href="https://www.behance.net/search/projects?search=editorial%20web%20design" target="_blank" rel="noopener noreferrer"><div class="site">Behance · Editorial selection</div><h3>Редакционная композиция</h3><p>Подборка для изучения модульных сеток, контраста масштаба, нестандартной верстки и арт-дирекции.</p><div class="url">Открыть подборку</div></a>
+      <a class="ref source reveal" href="https://www.behance.net/search/projects?search=industrial%20design%20minimalism" target="_blank" rel="noopener noreferrer"><div class="site">Behance · Industrial design</div><h3>Форма, материал и честность объекта</h3><p>Референсы предметного дизайна: точные пропорции, минимум декоративности и выразительность материала.</p><div class="url">Открыть подборку</div></a>
+      <a class="ref source reveal" href="https://www.behance.net/search/projects?search=architectural%20minimalism" target="_blank" rel="noopener noreferrer"><div class="site">Behance · Architecture</div><h3>Пространство, свет и пауза</h3><p>Архитектурные примеры для изучения негативного пространства, ритма, света и монументальной простоты.</p><div class="url">Открыть подборку</div></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="prompt">
+  <div class="shell">
+    <div class="section-head reveal">
+      <h2>Готовая инструкция агенту</h2>
+      <p>Этот блок можно вставлять в начало задачи для Cursor, Claude, ChatGPT или любого дизайн-агента.</p>
+    </div>
+    <div class="prompt reveal"><pre>Используй визуальный язык Layered Interface Method.
+
+Цель: создать премиальный цифровой продукт, который выглядит спокойным, точным и дорогим до чтения текста.
+
+Основные правила:
+- один доминирующий фокус на каждом экране;
+- крупная типографика, короткие формулировки и ясная иерархия;
+- много активного свободного пространства;
+- монохромная основа и не более одного управляемого акцентного цвета;
+- строгая сетка, повторяемые радиусы и шкала отступов;
+- мягкая глубина через свет, слои и blur, а не тяжёлые тени;
+- кинематографичные изображения без ощущения фотостока;
+- компоненты должны выглядеть произведёнными, а не декоративно нарисованными;
+- анимация только функциональная, плавная и инерционная;
+- каждый следующий блок раскрывает историю постепенно.
+
+Не использовать по умолчанию:
+неон, glow, шумные градиенты, чрезмерный glassmorphism, мультяшные иконки, emoji, тяжёлые тени, толстые рамки, декоративные графики, случайные 3D-объекты, перегруженный первый экран и типичный AI-generated look.
+
+Критерий качества:
+результат должен быть самостоятельным продуктом, в котором универсальные принципы ясности, ритма, пространства и внимания к деталям соединены в единую авторскую систему.</pre></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="shell">
+    <span>Layered Interface Method · Design System v1.0</span>
+    <span>Alexander Lim · 2026</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

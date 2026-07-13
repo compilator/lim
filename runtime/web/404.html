@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Layered Interface Method</title>
+  <meta name="description" content="The requested LIM page could not be found.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://design.iprompter.ru/404.html">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Page not found — Layered Interface Method">
+  <meta property="og:description" content="The requested LIM page could not be found.">
+  <meta property="og:url" content="https://design.iprompter.ru/404.html">
+  <meta name="twitter:card" content="summary">
+  <script>
+  try {
+    var t = localStorage.getItem("lim-theme");
+    if (t === "night" || t === "dark") document.documentElement.setAttribute("data-theme", "night");
+    else if (t === "day" || t === "light") document.documentElement.setAttribute("data-theme", "day");
+    else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.setAttribute("data-theme", "night");
+    else document.documentElement.setAttribute("data-theme", "day");
+    var lang = localStorage.getItem("lim-language");
+    if (lang === "ru" || lang === "en") document.documentElement.setAttribute("lang", lang);
+  } catch (e) { document.documentElement.setAttribute("data-theme", "day"); }
+  </script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/typography.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
+  <link rel="stylesheet" href="/assets/css/docs-chapter.css">
+  <link rel="stylesheet" href="/assets/css/switches.css">
+  <link rel="stylesheet" href="/assets/css/logo.css">
+  <link rel="stylesheet" href="/assets/css/menu.css">
+  <link rel="stylesheet" href="/assets/css/lim-navigation.css">
+  <link rel="stylesheet" href="/assets/css/utilities.css">
+  <style>
+    .error-page { min-height: 70vh; display: grid; align-content: center; gap: var(--space-5); max-width: 40rem; }
+    .error-page h1 { font-size: clamp(2.5rem, 6vw, 4rem); margin: 0; letter-spacing: -0.04em; }
+    .error-page p { color: var(--text-secondary); max-width: 36ch; }
+    .error-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: var(--space-4); }
+    .error-search { margin-top: var(--space-5); }
+    .error-search label { display: block; font-size: var(--text-xs); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-tertiary); margin-bottom: 8px; }
+    .error-search input { width: min(100%, 28rem); min-height: 44px; padding: 0 14px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); color: var(--text-primary); }
+  </style>
+</head>
+<body data-chapter="error">
+<header class="site-header" data-site-header>
+  <div class="site-header__inner">
+    <div class="site-header__lead">
+      <a href="/" class="brand lim-logo" aria-label="LIM — Layered Interface Method" data-i18n-aria="meta.siteName">
+        <svg viewBox="560 155 900 370" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <path class="lim-logo__letter" d="M610 246 C614.971 246 619 250.029 619 255 V404 C619 404.331 618.98 404.658 618.945 404.98 C618.964 404.987 618.982 404.994 619 405 C619 408 618.697 415.197 624 420.5 C627 423.5 635 427 642.5 427 H823 C827.971 427 832 431.029 832 436 V445 H642 C641.896 445 641.793 444.995 641.689 444.991 C627.981 444.821 614.865 440.345 608 432.5 C601.875 425.5 601 413 601 405.5 C601 405.313 601.019 405.138 601.053 404.972 C601.018 404.652 601 404.328 601 404 V246 H610Z" fill="currentColor"/>
+          <path class="lim-logo__cursor lim-logo__cursor--rest" d="M935 246 C939.971 246 944 250.029 944 255 V436 C944 440.971 939.971 445 935 445 H926 V246 H935Z" fill="currentColor"/>
+          <path class="lim-logo__cursor lim-logo__cursor--active" d="M935 193 C939.971 193 944 197.029 944 202 V486 C944 490.971 939.971 495 935 495 H926 V193 H935Z" fill="currentColor"/>
+          <path class="lim-logo__letter" d="M1355.32 246.02 C1355.72 245.993 1356.13 245.993 1356.53 246.02 H1367 C1371.97 246.02 1376 250.05 1376 255.02 V435 C1376 439.97 1371.97 444 1367 444 H1358 V265.772 L1223.52 410.168 C1220.16 413.773 1214.52 413.973 1210.91 410.616 L1210.23 409.979 C1210.11 409.881 1210 409.779 1209.88 409.674 L1206.23 406.257 L1204.32 404.483 L1204.33 404.478 L1067 276.063 V435.02 C1067 439.991 1062.97 444.02 1058 444.02 H1049 V246.02 H1058 C1061.1 246.02 1063.83 247.588 1065.45 249.972 L1216.65 391.361 L1349.39 248.839 C1349.62 248.595 1349.86 248.367 1350.1 248.154 L1352 246.02 H1355.32Z" fill="currentColor"/>
+          <text class="lim-logo__version" x="1392" y="238">1.0</text>
+        </svg>
+      </a>
+    </div>
+    <div class="site-header__actions">
+      <span data-lim-lang-switch class="lim-switches lim-switches--lang"></span>
+      <span data-lim-theme-switch-slot class="lim-switches lim-switches--theme"></span>
+    </div>
+  </div>
+</header>
+
+<main class="docs-main" style="padding: var(--space-8) var(--space-5);">
+  <div class="error-page">
+    <div data-lang-en>
+      <p class="page-hero__eyebrow">Error 404</p>
+      <h1>Page not found</h1>
+      <p>This address is not part of Layered Interface Method documentation. Check the URL or continue from a known chapter.</p>
+      <div class="error-actions">
+        <a class="lim-btn lim-btn--primary" href="/">Back to Overview</a>
+        <a class="lim-btn" href="/documentation.html">Open Guidelines</a>
+      </div>
+      <form class="error-search" action="/interface-library.html" method="get">
+        <label for="q-en">Search Interface Library</label>
+        <input id="q-en" name="q" type="search" placeholder="Search interfaces…" autocomplete="off">
+      </form>
+    </div>
+    <div data-lang-ru hidden>
+      <p class="page-hero__eyebrow">Ошибка 404</p>
+      <h1>Страница не найдена</h1>
+      <p>Этот адрес не входит в документацию Логики интерфейсных моделей. Проверьте URL или продолжите с известной главы.</p>
+      <div class="error-actions">
+        <a class="lim-btn lim-btn--primary" href="/">На обзор</a>
+        <a class="lim-btn" href="/documentation.html">Открыть руководство</a>
+      </div>
+      <form class="error-search" action="/interface-library.html" method="get">
+        <label for="q-ru">Поиск по библиотеке интерфейсов</label>
+        <input id="q-ru" name="q" type="search" placeholder="Поиск интерфейсов…" autocomplete="off">
+      </form>
+    </div>
+    <noscript>
+      <p><a href="/">Overview</a> · <a href="/documentation.html">Guidelines</a> · <a href="/interface-library.html">Interface Library</a></p>
+    </noscript>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span data-lim-version>Layered Interface Method v1.0</span>
+    <span>Alexander Lim · 2026</span>
+  </div>
+</footer>
+<script src="/assets/js/lim.js"></script>
+<script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/theme.js"></script>
+<script src="/assets/js/switches.js"></script>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>

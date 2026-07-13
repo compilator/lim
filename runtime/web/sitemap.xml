@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://design.iprompter.ru/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://design.iprompter.ru/documentation.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://design.iprompter.ru/interface-library.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://design.iprompter.ru/pages/research.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://design.iprompter.ru/pages/philosophy.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://design.iprompter.ru/pages/human-adaptive.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://design.iprompter.ru/pages/visual-language.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://design.iprompter.ru/pages/typography.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/pages/motion-language.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://design.iprompter.ru/pages/patterns.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/pages/playground.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://design.iprompter.ru/pages/prompts.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/pages/about.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/header.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/hero.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/feature-grid.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/pricing.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/faq.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/cta.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/sidebar.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/search-bar.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/input.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/modal.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/toast.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/article.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/documentation.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/accordion.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://design.iprompter.ru/interfaces/product-card.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>

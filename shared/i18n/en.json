@@ -1,0 +1,545 @@
+{
+  "meta": {
+    "siteName": "LIM — Layered Interface Method",
+    "descriptor": "An authorial design method for calm, precise and layered digital interfaces.",
+    "libraryTitle": "Interface Library",
+    "libraryDescription": "Encyclopedia of modern web interface patterns for calm, premium digital products.",
+    "guidelinesTitle": "Guidelines",
+    "motionTitle": "Motion Language",
+    "humanAdaptiveTitle": "Human Adaptive Interaction",
+    "versionLabel": "Layered Interface Method v{version} · Interface Library v{library}",
+    "canonicalOrigin": "https://design.iprompter.ru"
+  },
+  "brand": {
+    "short": "LIM",
+    "full": "LIM — Layered Interface Method",
+    "abbrev": "LIM"
+  },
+  "navigation": {
+    "primary": "Primary",
+    "overview": "Overview",
+    "guidelines": "Guidelines",
+    "library": "Interface Library",
+    "philosophy": "Philosophy",
+    "humanAdaptive": "Human Adaptive",
+    "foundations": "Foundations",
+    "typography": "Typography",
+    "motion": "Motion",
+    "components": "Components",
+    "patterns": "Patterns",
+    "caseStudies": "Case Studies",
+    "playground": "Playground",
+    "prompts": "Prompts",
+    "about": "About",
+    "documentation": "Documentation",
+    "libraryShort": "Library",
+    "docsTitle": "Documentation",
+    "openNav": "Open menu",
+    "closeNav": "Close menu",
+    "menuOpened": "Navigation menu opened",
+    "menuClosed": "Navigation menu closed",
+    "onThisPage": "On this page",
+    "github": "GitHub",
+    "breadcrumbLibrary": "Library",
+    "introduction": "Introduction",
+    "planned": "Planned",
+    "skipToContent": "Skip to content",
+    "research": "Research"
+  },
+  "navSystem": {
+    "menuTitle": "Navigate",
+    "groups": {
+      "documentation": "Documentation",
+      "building": "Building",
+      "about": "About"
+    }
+  },
+  "chapters": {
+    "introduction": {
+      "title": "Overview",
+      "navTitle": "Overview",
+      "description": "What Layered Interface Method is and why layered interfaces matter."
+    },
+    "guidelines": {
+      "title": "Guidelines",
+      "navTitle": "Guidelines",
+      "description": "The official documentation hub and chapter map."
+    },
+    "library": {
+      "title": "Interface Library",
+      "navTitle": "Interface Library",
+      "description": "177 interface patterns with demos, guidance, and code."
+    },
+    "philosophy": {
+      "title": "Philosophy",
+      "navTitle": "Philosophy",
+      "description": "Principles behind calm, precise, layered product design."
+    },
+    "human-adaptive": {
+      "title": "Human Adaptive Interaction",
+      "navTitle": "Human Adaptive",
+      "description": "Design for humans, input, reach, attention, haptics, and context — not viewports alone."
+    },
+    "foundations": {
+      "title": "Foundations",
+      "navTitle": "Foundations",
+      "description": "Tokens, type, color, space, and structural foundations."
+    },
+    "typography": {
+      "title": "Typography",
+      "navTitle": "Typography",
+      "description": "System typography stack and optical type rules."
+    },
+    "motion": {
+      "title": "Motion Language",
+      "navTitle": "Motion",
+      "description": "Motion that explains state without competing with content."
+    },
+    "components": {
+      "title": "Components",
+      "navTitle": "Components",
+      "description": "Reusable building blocks composed with Layered Interface Method rules."
+    },
+    "patterns": {
+      "title": "Patterns",
+      "navTitle": "Patterns",
+      "description": "Composed interface solutions for real product contexts."
+    },
+    "case-studies": {
+      "title": "Case Studies",
+      "navTitle": "Case Studies",
+      "description": "How LIM decisions shape product perception."
+    },
+    "playground": {
+      "title": "Playground",
+      "navTitle": "Playground",
+      "description": "Experiment with LIM tokens and interface behaviors."
+    },
+    "prompts": {
+      "title": "Prompts",
+      "navTitle": "Prompts",
+      "description": "Production prompts for generating LIM-aligned interfaces."
+    },
+    "about": {
+      "title": "About",
+      "navTitle": "About",
+      "description": "Authorship, intent, and how to use this method."
+    },
+    "research": {
+      "title": "Research Lab",
+      "navTitle": "Research",
+      "description": "Experimental research materials — not part of official LIM until validated."
+    }
+  },
+  "prompts": {
+    "introduction": "Explain Layered Interface Method (LIM) as an authorial design method for calm, precise and layered digital interfaces. Cover hierarchy, space, one dominant action, accessibility, and why motion must explain state rather than decorate.",
+    "guidelines": "Write a documentation outline for LIM Guidelines. Include foundations, motion, components, patterns, accessibility, and how teams should adopt the method without copying other design systems.",
+    "library": "Generate a catalog entry for a LIM Interface Library pattern. Include definition, when to use, when to avoid, anatomy, accessibility, motion, and a short AI prompt for implementation in HTML/CSS/vanilla JS.",
+    "philosophy": "Describe the philosophy of Layered Interface Method. Emphasize calm hierarchy, intentional emptiness, semantic structure, and spatial interface as a concept—not as the product name.",
+    "human-adaptive": "Explain LIM Human Adaptive Interaction: behavioral equivalence across mouse/touch/keyboard/pen, human reach model, attention zone instead of hover on touch, input-native component contracts, progressive sensor use, environmental awareness, and LIM.haptics semantic tokens. End with: Design for Humans. Not for Viewports.",
+    "foundations": "Define LIM Foundations: color tokens for light/dark, typography scale, spacing rhythm, borders, focus states, and how they support calm product UI without decorative noise.",
+    "motion": "Create motion guidance for Layered Interface Method. Prefer opacity and transform, short durations, meaningful easing, hierarchy of motion, reduced-motion support, and no bounce or decorative loops. Include duration tokens and when not to animate.",
+    "components": "Design a calm UI component set following LIM: clear hierarchy, 44px touch targets, visible focus, light/dark themes, subtle state transitions, HTML/CSS/vanilla JS only.",
+    "patterns": "Compose an interface pattern with LIM rules: one job per section, one dominant CTA, accessible landmarks, responsive behavior, and no dependence on hover for critical actions.",
+    "case-studies": "Write a short case study showing how LIM improves clarity: before/after hierarchy, reduced motion noise, stronger primary action, and measurable UX perception benefits.",
+    "playground": "Propose interactive playground experiments for LIM tokens: theme, duration, easing, spacing density, and focus visibility—using HTML, CSS, and vanilla JavaScript only.",
+    "prompts": "Create a reusable production prompt template for generating LIM interfaces. Require semantic HTML, accessibility, light/dark themes, calm motion, and no framework dependencies.",
+    "about": "Summarize Layered Interface Method for an about page: authorial method by Alexander Lim, purpose, scope of the Interface Library, and how teams should apply it responsibly.",
+    "fallback": "Create an interface following Layered Interface Method (LIM): calm hierarchy, semantic HTML, accessible interaction, light/dark themes, subtle motion, HTML/CSS/vanilla JS.",
+    "research": "Explain LIM Research Lab as an experimental area. Cover the research cycle from observation to Interface Library, stress that ideas stay hypotheses until literature review or practical validation, and list topics: Human Reach, Attention Zone, Behavioral Equivalence, Environmental Awareness, Sensor Driven UX, Haptic Confirmation, Reading Rail, Input Native Design."
+  },
+  "hero": {
+    "eyebrow": "LIM · v1.0",
+    "titleLine1": "Layered Interface",
+    "titleLine2": "Method.",
+    "subtitle": "An authorial design method for calm, precise and layered digital interfaces.",
+    "ctaPrimary": "Open documentation",
+    "ctaSecondary": "Browse chapters",
+    "scroll": "Scroll to explore",
+    "created": "Created by Alexander Lim · 2026",
+    "aria": "Layered Interface Method",
+    "themeToggle": "Toggle time of day"
+  },
+  "buttons": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "download": "Download",
+    "expand": "Expand",
+    "collapse": "Collapse",
+    "play": "Play",
+    "replay": "Replay",
+    "code": "Code",
+    "clearFilters": "Clear filters",
+    "reset": "Reset",
+    "viewPattern": "View pattern →",
+    "copyPrompt": "Copy prompt"
+  },
+  "status": {
+    "ready": "Ready",
+    "preview": "Preview",
+    "planned": "Planned",
+    "future": "Future",
+    "legend": "Status legend",
+    "previewNote": "Preview status: live demo and code are available. Full documentation continues to evolve."
+  },
+  "library": {
+    "eyebrow": "Interface Library",
+    "title": "Interface Library",
+    "lead": "An authorial design method for calm, precise and layered digital interfaces.",
+    "searchPlaceholder": "Search interfaces...",
+    "searchLabel": "Search interfaces",
+    "showing": "Showing",
+    "patterns": "patterns",
+    "patternsTotal": "Interface Patterns",
+    "empty": "No interfaces match your search.",
+    "categories": "Categories",
+    "all": "All",
+    "demo": "Demo"
+  },
+  "footer": {
+    "license": "License",
+    "licenseText": "MIT — free to use with attribution",
+    "version": "Version",
+    "author": "Author",
+    "repository": "Repository",
+    "github": "GitHub"
+  },
+  "aiPrompt": {
+    "eyebrow": "Generate with Layered Interface Method",
+    "title": "AI Prompt",
+    "description": "Production prompt aligned with this chapter. Copy it into your AI tool to generate Layered Interface Method–consistent output.",
+    "tokens": "tokens",
+    "copied": "Prompt copied",
+    "downloaded": "Prompt downloaded",
+    "translateLabel": "Translate AI Prompts",
+    "translateHint": "When off, prompts stay in English. When on, show the Russian version if available.",
+    "translateOn": "AI prompts: translated",
+    "translateOff": "AI prompts: English"
+  },
+  "chapterNav": {
+    "label": "Chapter navigation",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "pattern": {
+    "liveDemo": "Live Demo",
+    "anatomy": "Anatomy",
+    "variants": "Variants",
+    "states": "States",
+    "guidelines": "Usage Guidelines",
+    "useWhen": "Use when",
+    "avoidWhen": "Avoid when",
+    "rules": "Rules",
+    "doDont": "Do / Don’t",
+    "do": "Do",
+    "dont": "Don’t",
+    "responsive": "Responsive Behavior",
+    "accessibility": "Accessibility",
+    "motion": "Motion",
+    "audit": "Audit",
+    "bad": "Bad",
+    "good": "Good",
+    "whyBad": "Why this fails",
+    "whyGood": "Why this works",
+    "usedIn": "Used in",
+    "uses": "Uses",
+    "commonMistakes": "Common Mistakes",
+    "related": "Related Patterns",
+    "code": "Code",
+    "aiPrompt": "AI Prompt",
+    "previous": "Previous",
+    "next": "Next",
+    "difficulty": {
+      "Basic": "Basic",
+      "Intermediate": "Intermediate",
+      "Advanced": "Advanced"
+    },
+    "codeNote": "Connect Font Awesome Free 7 locally, then include the HTML, CSS, and JavaScript for this pattern. No frameworks required.",
+    "roadmap": "Roadmap",
+    "roadmapLead": "This pattern is catalogued in Layered Interface Method but is not a Ready reference yet.",
+    "premiumNote": "Premium reference: full documentation section set.",
+    "desktop": "Desktop",
+    "tablet": "Tablet",
+    "mobile": "Mobile",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "theme": {
+    "label": "Color theme",
+    "toLight": "Switch to light theme",
+    "toDark": "Switch to dark theme"
+  },
+  "language": {
+    "label": "Language",
+    "toEn": "Switch to English",
+    "toRu": "Switch to Russian",
+    "en": "EN",
+    "ru": "RU"
+  },
+  "messages": {
+    "loading": "Loading…",
+    "error": "Something went wrong.",
+    "demoUnavailable": "The demo module for this pattern could not be loaded."
+  },
+  "docs": {
+    "introduction": "Introduction",
+    "theory": "Theory",
+    "guidelines": "Guidelines",
+    "checklist": "Checklist",
+    "examples": "Interactive Examples",
+    "code": "Code",
+    "homeTitle": "A method, not a bag of effects",
+    "homeLead": "Layered Interface Method defines how to think and assemble interfaces. This site is the official documentation: each chapter covers one theme.",
+    "whatTitle": "What it is",
+    "whatBody": "An authorial visual language for sites, products, and digital presentations. It combines large typography, space, strict hierarchy, and controlled motion.",
+    "chaptersTitle": "Chapters",
+    "chaptersLead": "Documentation is intentionally split. The home page does not contain the entire system.",
+    "typographyTitle": "Typography",
+    "typographyLead": "LIM uses system typography — not a downloaded brand font package.",
+    "typographyStackNote": "The primary interface family is defined once and reused everywhere via --lim-font-sans."
+  },
+  "pages": {
+    "philosophy": {
+      "eyebrow": "Chapter 01",
+      "title": "Philosophy",
+      "lead": "Meaning before decoration. Space, hierarchy, and quiet confidence as the foundation of an interface.",
+      "titleDoc": "Philosophy — Layered Interface Method",
+      "description": "Meaning before decoration. Space, hierarchy, and quiet confidence as the foundation of an interface."
+    },
+    "guidelines": {
+      "eyebrow": "Guidelines",
+      "title": "Documentation",
+      "lead": "Complete reference for designing calm, premium and timeless digital products.",
+      "titleDoc": "Guidelines — Layered Interface Method",
+      "description": "Complete reference for designing calm, premium and timeless digital products."
+    },
+    "humanAdaptive": {
+      "eyebrow": "Core principle",
+      "title": "Human Adaptive Interaction",
+      "lead": "LIM no longer designs only for screen size. It designs for the human, the device, the input method, and the surrounding context.",
+      "titleDoc": "Human Adaptive Interaction — Layered Interface Method",
+      "description": "Design for humans, devices, and context — not viewports alone. Behavioral equivalence, reach, attention, haptics, and sensors."
+    },
+    "motion": {
+      "eyebrow": "Chapter",
+      "title": "Motion Language",
+      "lead": "Motion that explains state without competing with content.",
+      "titleDoc": "Motion Language — Layered Interface Method",
+      "description": "Motion guidance for calm, precise interfaces: duration, easing, hierarchy, and reduced motion."
+    },
+    "foundations": {
+      "eyebrow": "Chapter",
+      "title": "Foundations",
+      "lead": "Tokens, type, color, space, and structural foundations.",
+      "titleDoc": "Foundations — Layered Interface Method",
+      "description": "Design tokens, typography, color, space, and structural foundations of Layered Interface Method."
+    },
+    "typography": {
+      "eyebrow": "Chapter",
+      "title": "Typography",
+      "lead": "System typography stack and optical type rules.",
+      "titleDoc": "Typography — Layered Interface Method",
+      "description": "System typography stack and optical type rules for Layered Interface Method."
+    },
+    "components": {
+      "eyebrow": "Chapter",
+      "title": "Components",
+      "lead": "Reusable building blocks composed with Layered Interface Method rules.",
+      "titleDoc": "Components — Layered Interface Method",
+      "description": "Reusable building blocks composed with Layered Interface Method rules."
+    },
+    "patterns": {
+      "eyebrow": "Chapter",
+      "title": "Patterns",
+      "lead": "Composed interface solutions for real product contexts.",
+      "titleDoc": "Patterns — Layered Interface Method",
+      "description": "Composed interface solutions for real product contexts."
+    },
+    "caseStudies": {
+      "eyebrow": "Chapter",
+      "title": "Case Studies",
+      "lead": "How LIM decisions shape product perception.",
+      "titleDoc": "Case Studies — Layered Interface Method",
+      "description": "How Layered Interface Method decisions shape product perception."
+    },
+    "playground": {
+      "eyebrow": "Chapter",
+      "title": "Playground",
+      "lead": "Experiment with LIM tokens and interface behaviors.",
+      "titleDoc": "Playground — Layered Interface Method",
+      "description": "Experiment with Layered Interface Method tokens and interface behaviors."
+    },
+    "prompts": {
+      "eyebrow": "Chapter",
+      "title": "Prompt Library",
+      "lead": "Production prompts for generating LIM-aligned interfaces.",
+      "titleDoc": "Prompt Library — Layered Interface Method",
+      "description": "Production prompts for generating Layered Interface Method–aligned interfaces."
+    },
+    "about": {
+      "eyebrow": "Chapter",
+      "title": "About",
+      "lead": "Authorship, intent, and how to use this method.",
+      "titleDoc": "About — Layered Interface Method",
+      "description": "Authorship, intent, and how to use Layered Interface Method."
+    },
+    "library": {
+      "eyebrow": "Interface Library",
+      "title": "Interface Library",
+      "lead": "An authorial design method for calm, precise and layered digital interfaces.",
+      "titleDoc": "Interface Library — Layered Interface Method",
+      "description": "Encyclopedia of modern web interface patterns for calm, premium digital products."
+    },
+    "introduction": {
+      "eyebrow": "Introduction",
+      "title": "Layered Interface Method",
+      "lead": "An authorial design method for calm, precise and layered digital interfaces.",
+      "titleDoc": "Layered Interface Method",
+      "description": "An authorial design method for calm, precise and layered digital interfaces."
+    },
+    "research": {
+      "eyebrow": "Research Lab",
+      "title": "Research Lab",
+      "lead": "Experimental materials that may become LIM principles only after research and validation.",
+      "titleDoc": "Research Lab — Layered Interface Method",
+      "description": "LIM Research Lab: manifesto, whitepaper scaffold, principles, framework, terminology, and roadmap. In progress — not official method yet."
+    },
+    "mobileNavLab": {
+      "titleDoc": "Mobile Navigation Lab — Layered Interface Method",
+      "description": "Experimental LIM mobile navigation prototype: reading markers and bottom chapter menu.",
+      "eyebrow": "Mobile Navigation Lab",
+      "title": "Overview — Mobile Navigation Lab",
+      "lead": "Same documentation content with an experimental mobile navigation model."
+    },
+    "mobileNavLabB": {
+      "titleDoc": "Mobile Navigation Lab B — Layered Interface Method",
+      "description": "Second experimental LIM mobile navigation page based on Human Adaptive content.",
+      "title": "Human Adaptive — Navigation Lab B",
+      "lead": "Longer chapter copy for stress-testing markers, attention, and the bottom sheet."
+    }
+  },
+  "terms": {
+    "header": "Header",
+    "button": "Button",
+    "card": "Card",
+    "pattern": "Pattern",
+    "library": "Library",
+    "foundation": "Foundation",
+    "motion": "Motion",
+    "accessibility": "Accessibility",
+    "discoverability": "Discoverability",
+    "behavioralEquivalence": "Behavioral Equivalence",
+    "humanReach": "Human Reach",
+    "attentionZone": "Attention Zone",
+    "environmentalAwareness": "Environmental Awareness",
+    "inputNativeDesign": "Input Native Design"
+  },
+  "demos": {
+    "hapticsAvailable": "Haptics API available on this device (progressive).",
+    "hapticsUnavailable": "No vibration API here — tokens still document intent; UI works without haptics.",
+    "hapticsTriggered": "Triggered LIM.haptics.trigger(\"{token}\")",
+    "hapticsSkipped": "Token \"{token}\" recorded — vibration skipped (unsupported, disabled, or reduced motion).",
+    "sensorStatus": "Time of day: {tod} · Orientation: {orientation} · Reduced motion: {reduced}",
+    "landscape": "landscape",
+    "portrait": "portrait",
+    "on": "on",
+    "off": "off",
+    "durationTitle": "Duration comparison",
+    "durationDesc": "Same movement, different time. LIM prefers 160–350ms for most interface state changes; 500ms+ is reserved for large spatial shifts.",
+    "curvesTitle": "Motion curves",
+    "curvesDesc": "Curves communicate intention. Linear feels mechanical; LIM Standard settles quickly without bounce.",
+    "attentionTitle": "Attention hierarchy",
+    "attentionDesc": "If everything moves, nothing is important. Animate the change that explains state; leave supporting material quiet.",
+    "sharedTitle": "Shared elements",
+    "sharedDesc": "Keep continuity between list and detail. A FLIP-like expansion preserves object permanence better than a hard swap.",
+    "pushTitle": "Push vs Overlay",
+    "pushDesc": "Overlay keeps context visible. Push reflows the primary surface. Choose based on whether the user must compare both layers.",
+    "arcTitle": "Arc motion",
+    "arcDesc": "Natural paths often curve. Straight teleportation feels abrupt; a soft arc suggests physical continuity without cartoon physics.",
+    "physicsTitle": "Physics",
+    "physicsDesc": "Deceleration is welcome. Overshoot is not the default for serious product interfaces.",
+    "distanceTitle": "Distance",
+    "distanceDesc": "Travel distance should stay proportional to the size of the change."
+  },
+  "readingRail": {
+    "label": "Reading progress"
+  },
+  "home": {
+    "mapTitle": "Where to go next",
+    "mapLead": "MVP is ready: guidelines, library, motion, human adaptive interaction, and fifteen premium patterns.",
+    "cardGuidelines": "Guidelines",
+    "cardGuidelinesDesc": "Method map, foundations, and chapter index.",
+    "cardLibrary": "Interface Library",
+    "cardLibraryDesc": "177 patterns with honest Ready / Preview / Planned statuses.",
+    "cardMotion": "Motion Language",
+    "cardMotionDesc": "Motion that explains state — labs included.",
+    "cardHuman": "Human Adaptive",
+    "cardHumanDesc": "Reach, attention, input-native design, haptics.",
+    "cardPremium": "Premium Patterns",
+    "cardPremiumDesc": "Fifteen complete references with demo, audit, and code.",
+    "cardGenerate": "Generate with LIM",
+    "cardGenerateDesc": "Production prompts for calm, accessible interfaces.",
+    "diffTitle": "Not only responsive",
+    "diffBody": "Responsive adapts to the screen. LIM adapts to the human, the input, and the surrounding context — while keeping hierarchy calm."
+  },
+  "error": {
+    "title": "Page not found",
+    "lead": "This address is not part of Layered Interface Method documentation."
+  },
+  "research": {
+    "badge": "In Progress",
+    "warningEyebrow": "Experimental Area",
+    "statusesTitle": "Research statuses",
+    "statusesLead": "Materials move through stages. Nothing here is auto-promoted to Validated.",
+    "topicsTitle": "Research topics",
+    "topicsLead": "Each card will grow into a full study. Today: short descriptions only.",
+    "status": {
+      "idea": "Idea",
+      "research": "Research",
+      "prototype": "Prototype",
+      "experiment": "Experiment",
+      "validated": "Validated",
+      "integrated": "Integrated into LIM"
+    },
+    "topic": {
+      "humanReach": "Natural reach zones for hands and thumbs across devices.",
+      "attentionZone": "Touch-native preview region as an alternative to hover.",
+      "behavioralEquivalence": "Same user intent expressed through input-native behaviors.",
+      "environmentalAwareness": "Light, time, and orientation as calm contextual signals.",
+      "sensorDriven": "Progressive sensors that never block the core experience.",
+      "haptic": "Semantic tactile feedback tied to state, not decoration.",
+      "readingRail": "Chapter reading progress without competing with content.",
+      "inputNative": "Component contracts for mouse, touch, keyboard, and pen."
+    }
+  },
+  "mobileNav": {
+    "badge": "Mobile Navigation Lab",
+    "warningEyebrow": "Experimental",
+    "warning": "Experimental interface. Navigation hypotheses are being tested.",
+    "menu": "Menu",
+    "close": "Close",
+    "currentChapter": "Current chapter",
+    "sections": "Sections",
+    "otherChapters": "Other chapters",
+    "previousChapter": "Previous chapter",
+    "nextChapter": "Next chapter",
+    "readingProgress": "Reading progress",
+    "readingRail": "Section markers",
+    "openSectionNav": "Open section navigation",
+    "tapAgain": "Tap again to go",
+    "go": "Go",
+    "sheetTitle": "Documentation",
+    "pageTitle": "Overview — Mobile Navigation Lab",
+    "pageLead": "Same documentation content with an experimental mobile navigation model.",
+    "titleDoc": "Mobile Navigation Lab — Layered Interface Method",
+    "description": "Experimental LIM mobile navigation prototype: reading markers and bottom chapter menu.",
+    "secPhilosophy": "Philosophy",
+    "secFoundations": "Foundations",
+    "secMotion": "Motion",
+    "secAdaptive": "Human Adaptive",
+    "secApply": "How to apply",
+    "labB": "Lab B · Human Adaptive",
+    "labBBadge": "Mobile Navigation Lab B",
+    "backToLabA": "← Lab A (Overview)"
+  }
+}

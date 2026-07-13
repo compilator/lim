@@ -1,0 +1,15 @@
+/* demos/select.js — LIM live demo */
+(function (global) {
+  global.LIMDemos = global.LIMDemos || {};
+  global.LIMDemos["select"] = {
+    toolbarHtml: "<div class=\"demo-toolbar\" role=\"toolbar\" aria-label=\"Demo controls\">\n  <div class=\"demo-toolbar__group\">\n    <button type=\"button\" data-demo-viewport-btn=\"desktop\" aria-pressed=\"true\">Desktop</button>\n    <button type=\"button\" data-demo-viewport-btn=\"tablet\" aria-pressed=\"false\">Tablet</button>\n    <button type=\"button\" data-demo-viewport-btn=\"mobile\" aria-pressed=\"false\">Mobile</button>\n  </div>\n  <div class=\"demo-toolbar__group\">\n    <button type=\"button\" data-demo-theme-btn=\"light\" aria-pressed=\"true\">Light</button>\n    <button type=\"button\" data-demo-theme-btn=\"dark\" aria-pressed=\"false\">Dark</button>\n  </div>\n  <button type=\"button\" class=\"lim-btn\" data-demo-reset>Reset</button>\n</div>",
+    html: "<div class=\"demo-block\"><div class=\"lim-field\">\n  <label for=\"lim-plan\">Plan</label>\n  <select id=\"lim-plan\"><option>Starter</option><option selected>Team</option><option>Scale</option></select>\n</div></div>",
+    code: {
+      html: "<div class=\"demo-block\"><div class=\"lim-field\">\n  <label for=\"lim-plan\">Plan</label>\n  <select id=\"lim-plan\"><option>Starter</option><option selected>Team</option><option>Scale</option></select>\n</div></div>",
+      css: "/* Pattern styles live in demos.css */",
+      js: "/* Progressive enhancement optional */"
+    },
+    init: function (root) {
+    }
+  };
+})(typeof window !== "undefined" ? window : globalThis);

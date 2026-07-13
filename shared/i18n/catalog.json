@@ -1,0 +1,1808 @@
+{
+  "categories": {
+    "Navigation": {
+      "en": "Navigation",
+      "ru": "Навигация"
+    },
+    "Marketing": {
+      "en": "Marketing",
+      "ru": "Маркетинг"
+    },
+    "Commerce": {
+      "en": "Commerce",
+      "ru": "Коммерция"
+    },
+    "Content": {
+      "en": "Content",
+      "ru": "Контент"
+    },
+    "Dashboard": {
+      "en": "Dashboard",
+      "ru": "Дашборд"
+    },
+    "Forms": {
+      "en": "Forms",
+      "ru": "Формы"
+    },
+    "Feedback": {
+      "en": "Feedback",
+      "ru": "Обратная связь"
+    },
+    "Utilities": {
+      "en": "Utilities",
+      "ru": "Утилиты"
+    }
+  },
+  "patterns": {
+    "header": {
+      "title": {
+        "en": "Header",
+        "ru": "Шапка"
+      },
+      "description": {
+        "en": "Site-wide top bar with brand, links, and actions.",
+        "ru": "Верхняя панель сайта с брендом, ссылками и действиями."
+      }
+    },
+    "mega-menu": {
+      "title": {
+        "en": "Mega Menu",
+        "ru": "Мегаменю"
+      },
+      "description": {
+        "en": "Large multi-column navigation panel for complex IA.",
+        "ru": "Крупная многоколоночная панель навигации для сложной структуры."
+      }
+    },
+    "sidebar": {
+      "title": {
+        "en": "Sidebar",
+        "ru": "Боковая панель"
+      },
+      "description": {
+        "en": "Persistent vertical navigation for documentation and apps.",
+        "ru": "Постоянная вертикальная навигация для документации и приложений."
+      }
+    },
+    "breadcrumbs": {
+      "title": {
+        "en": "Breadcrumbs",
+        "ru": "Хлебные крошки"
+      },
+      "description": {
+        "en": "Hierarchical path showing current location in the site.",
+        "ru": "Иерархический путь, показывающий текущее место на сайте."
+      }
+    },
+    "pagination": {
+      "title": {
+        "en": "Pagination",
+        "ru": "Пагинация"
+      },
+      "description": {
+        "en": "Paged navigation through long result sets.",
+        "ru": "Постраничная навигация по длинным наборам результатов."
+      }
+    },
+    "tabs": {
+      "title": {
+        "en": "Tabs",
+        "ru": "Вкладки"
+      },
+      "description": {
+        "en": "Horizontal section switcher within a page context.",
+        "ru": "Горизонтальный переключатель разделов в контексте страницы."
+      }
+    },
+    "bottom-navigation": {
+      "title": {
+        "en": "Bottom Navigation",
+        "ru": "Нижняя навигация"
+      },
+      "description": {
+        "en": "Mobile-first primary destinations along the bottom edge.",
+        "ru": "Основные разделы у нижнего края экрана для мобильных."
+      }
+    },
+    "toolbar": {
+      "title": {
+        "en": "Toolbar",
+        "ru": "Панель инструментов"
+      },
+      "description": {
+        "en": "Compact action strip for contextual page tools.",
+        "ru": "Компактная полоса действий для контекстных инструментов страницы."
+      }
+    },
+    "dock": {
+      "title": {
+        "en": "Dock",
+        "ru": "Док"
+      },
+      "description": {
+        "en": "Pinned utility strip for frequent global actions.",
+        "ru": "Закреплённая утилитарная полоса для частых глобальных действий."
+      }
+    },
+    "command-palette": {
+      "title": {
+        "en": "Command Palette",
+        "ru": "Командная палитра"
+      },
+      "description": {
+        "en": "Keyboard-first search for pages and actions.",
+        "ru": "Клавиатурный поиск страниц и действий."
+      }
+    },
+    "search-bar": {
+      "title": {
+        "en": "Search Bar",
+        "ru": "Строка поиска"
+      },
+      "description": {
+        "en": "Primary query input for site-wide discovery.",
+        "ru": "Основное поле запроса для поиска по сайту."
+      }
+    },
+    "search-results": {
+      "title": {
+        "en": "Search Results",
+        "ru": "Результаты поиска"
+      },
+      "description": {
+        "en": "Structured listing of matches with ranking and filters.",
+        "ru": "Структурированный список совпадений с ранжированием и фильтрами."
+      }
+    },
+    "filters": {
+      "title": {
+        "en": "Filters",
+        "ru": "Фильтры"
+      },
+      "description": {
+        "en": "Faceted controls that refine a content collection.",
+        "ru": "Фасетные элементы управления для уточнения коллекции контента."
+      }
+    },
+    "sorting": {
+      "title": {
+        "en": "Sorting",
+        "ru": "Сортировка"
+      },
+      "description": {
+        "en": "Ordering controls for lists, catalogs, and tables.",
+        "ru": "Элементы управления порядком списков, каталогов и таблиц."
+      }
+    },
+    "footer-navigation": {
+      "title": {
+        "en": "Footer Navigation",
+        "ru": "Навигация в подвале"
+      },
+      "description": {
+        "en": "Secondary link groups in the site footer.",
+        "ru": "Вторичные группы ссылок в подвале сайта."
+      }
+    },
+    "skip-link": {
+      "title": {
+        "en": "Skip Link",
+        "ru": "Ссылка пропуска"
+      },
+      "description": {
+        "en": "Accessibility jump to main content.",
+        "ru": "Ссылка доступности для перехода к основному контенту."
+      }
+    },
+    "anchor-navigation": {
+      "title": {
+        "en": "Anchor Navigation",
+        "ru": "Якорная навигация"
+      },
+      "description": {
+        "en": "In-page jump links for long scrolling pages.",
+        "ru": "Якорные ссылки для длинных прокручиваемых страниц."
+      }
+    },
+    "segmented-control": {
+      "title": {
+        "en": "Segmented Control",
+        "ru": "Сегментированный переключатель"
+      },
+      "description": {
+        "en": "Mutually exclusive view or mode switcher.",
+        "ru": "Взаимоисключающий переключатель вида или режима."
+      }
+    },
+    "language-switcher": {
+      "title": {
+        "en": "Language Switcher",
+        "ru": "Переключатель языка"
+      },
+      "description": {
+        "en": "Locale and language selection control.",
+        "ru": "Элемент выбора локали и языка."
+      }
+    },
+    "account-menu": {
+      "title": {
+        "en": "Account Menu",
+        "ru": "Меню аккаунта"
+      },
+      "description": {
+        "en": "User account dropdown with profile and session actions.",
+        "ru": "Выпадающее меню пользователя с профилем и сессией."
+      }
+    },
+    "mobile-drawer": {
+      "title": {
+        "en": "Mobile Drawer",
+        "ru": "Мобильный ящик"
+      },
+      "description": {
+        "en": "Off-canvas navigation panel for small screens.",
+        "ru": "Панель навигации вне холста для маленьких экранов."
+      }
+    },
+    "sticky-subnav": {
+      "title": {
+        "en": "Sticky Subnav",
+        "ru": "Липкая поднавигация"
+      },
+      "description": {
+        "en": "Secondary navigation that sticks under the header.",
+        "ru": "Вторичная навигация, закреплённая под шапкой."
+      }
+    },
+    "table-of-contents": {
+      "title": {
+        "en": "Table of Contents",
+        "ru": "Оглавление"
+      },
+      "description": {
+        "en": "On-this-page outline for long articles and docs.",
+        "ru": "Оглавление страницы для длинных статей и документации."
+      }
+    },
+    "context-menu": {
+      "title": {
+        "en": "Context Menu",
+        "ru": "Контекстное меню"
+      },
+      "description": {
+        "en": "Right-click or long-press action menu.",
+        "ru": "Меню действий по правому клику или долгому нажатию."
+      }
+    },
+    "notification-menu": {
+      "title": {
+        "en": "Notification Menu",
+        "ru": "Меню уведомлений"
+      },
+      "description": {
+        "en": "Header panel for alerts and system messages.",
+        "ru": "Панель в шапке для оповещений и системных сообщений."
+      }
+    },
+    "hero": {
+      "title": {
+        "en": "Hero",
+        "ru": "Герой"
+      },
+      "description": {
+        "en": "Dominant first viewport with message, support, and CTA.",
+        "ru": "Доминирующий первый экран с сообщением, поддержкой и призывом."
+      }
+    },
+    "feature-grid": {
+      "title": {
+        "en": "Feature Grid",
+        "ru": "Сетка возможностей"
+      },
+      "description": {
+        "en": "Modular grid of product or service capabilities.",
+        "ru": "Модульная сетка возможностей продукта или услуги."
+      }
+    },
+    "pricing": {
+      "title": {
+        "en": "Pricing",
+        "ru": "Тарифы"
+      },
+      "description": {
+        "en": "Plan comparison with emphasis on conversion.",
+        "ru": "Сравнение тарифов с акцентом на конверсию."
+      }
+    },
+    "testimonials": {
+      "title": {
+        "en": "Testimonials",
+        "ru": "Отзывы"
+      },
+      "description": {
+        "en": "Social proof quotes from customers or partners.",
+        "ru": "Социальное доказательство — цитаты клиентов или партнёров."
+      }
+    },
+    "faq": {
+      "title": {
+        "en": "FAQ",
+        "ru": "Частые вопросы"
+      },
+      "description": {
+        "en": "Expandable answers to common questions.",
+        "ru": "Раскрывающиеся ответы на частые вопросы."
+      }
+    },
+    "cta": {
+      "title": {
+        "en": "CTA",
+        "ru": "Призыв к действию"
+      },
+      "description": {
+        "en": "Focused call-to-action block driving one next step.",
+        "ru": "Сфокусированный блок призыва, ведущий к одному следующему шагу."
+      }
+    },
+    "logo-cloud": {
+      "title": {
+        "en": "Logo Cloud",
+        "ru": "Облако логотипов"
+      },
+      "description": {
+        "en": "Trusted brand marks for credibility.",
+        "ru": "Логотипы доверенных брендов для укрепления доверия."
+      }
+    },
+    "timeline": {
+      "title": {
+        "en": "Timeline",
+        "ru": "Таймлайн"
+      },
+      "description": {
+        "en": "Sequential story of process, history, or roadmap.",
+        "ru": "Последовательная история процесса, хронологии или дорожной карты."
+      }
+    },
+    "comparison": {
+      "title": {
+        "en": "Comparison",
+        "ru": "Сравнение"
+      },
+      "description": {
+        "en": "Side-by-side evaluation of options or competitors.",
+        "ru": "Побочное сравнение вариантов или конкурентов."
+      }
+    },
+    "stats": {
+      "title": {
+        "en": "Stats",
+        "ru": "Статистика"
+      },
+      "description": {
+        "en": "Key metrics presented as a scannable strip or grid.",
+        "ru": "Ключевые метрики в виде сканируемой полосы или сетки."
+      }
+    },
+    "gallery": {
+      "title": {
+        "en": "Gallery",
+        "ru": "Галерея"
+      },
+      "description": {
+        "en": "Curated visual collection for campaigns and work.",
+        "ru": "Кураторская визуальная подборка для кампаний и работ."
+      }
+    },
+    "newsletter": {
+      "title": {
+        "en": "Newsletter",
+        "ru": "Рассылка"
+      },
+      "description": {
+        "en": "Email capture with value proposition.",
+        "ru": "Сбор email с ценностным предложением."
+      }
+    },
+    "blog-grid": {
+      "title": {
+        "en": "Blog Grid",
+        "ru": "Сетка блога"
+      },
+      "description": {
+        "en": "Editorial index of articles and stories.",
+        "ru": "Редакционный индекс статей и историй."
+      }
+    },
+    "announcement-bar": {
+      "title": {
+        "en": "Announcement Bar",
+        "ru": "Полоса объявлений"
+      },
+      "description": {
+        "en": "Thin top banner for launches and notices.",
+        "ru": "Тонкий верхний баннер для запусков и уведомлений."
+      }
+    },
+    "split-hero": {
+      "title": {
+        "en": "Split Hero",
+        "ru": "Разделённый герой"
+      },
+      "description": {
+        "en": "Two-column hero with copy and media.",
+        "ru": "Двухколоночный герой с текстом и медиа."
+      }
+    },
+    "video-hero": {
+      "title": {
+        "en": "Video Hero",
+        "ru": "Видео-герой"
+      },
+      "description": {
+        "en": "Cinematic hero driven by motion media.",
+        "ru": "Кинематографичный герой на основе видео."
+      }
+    },
+    "team-grid": {
+      "title": {
+        "en": "Team Grid",
+        "ru": "Сетка команды"
+      },
+      "description": {
+        "en": "People cards for company and about pages.",
+        "ru": "Карточки людей для страниц компании и «О нас»."
+      }
+    },
+    "process-steps": {
+      "title": {
+        "en": "Process Steps",
+        "ru": "Шаги процесса"
+      },
+      "description": {
+        "en": "Numbered journey explaining how something works.",
+        "ru": "Нумерованный путь, объясняющий, как что-то работает."
+      }
+    },
+    "integrations": {
+      "title": {
+        "en": "Integrations",
+        "ru": "Интеграции"
+      },
+      "description": {
+        "en": "Partner and tool ecosystem showcase.",
+        "ru": "Витрина экосистемы партнёров и инструментов."
+      }
+    },
+    "case-study-grid": {
+      "title": {
+        "en": "Case Study Grid",
+        "ru": "Сетка кейсов"
+      },
+      "description": {
+        "en": "Portfolio of narrative product stories.",
+        "ru": "Портфолио нарративных продуктовых историй."
+      }
+    },
+    "press-mentions": {
+      "title": {
+        "en": "Press Mentions",
+        "ru": "Упоминания в прессе"
+      },
+      "description": {
+        "en": "Media logos and coverage highlights.",
+        "ru": "Логотипы СМИ и ключевые упоминания."
+      }
+    },
+    "contact-block": {
+      "title": {
+        "en": "Contact Block",
+        "ru": "Блок контактов"
+      },
+      "description": {
+        "en": "Reach-out section with channels and form.",
+        "ru": "Секция связи с каналами и формой."
+      }
+    },
+    "social-proof-bar": {
+      "title": {
+        "en": "Social Proof Bar",
+        "ru": "Полоса социального доказательства"
+      },
+      "description": {
+        "en": "Compact trust signals under the hero.",
+        "ru": "Компактные сигналы доверия под героем."
+      }
+    },
+    "marquee": {
+      "title": {
+        "en": "Marquee",
+        "ru": "Бегущая строка"
+      },
+      "description": {
+        "en": "Continuous strip of logos or keywords.",
+        "ru": "Непрерывная полоса логотипов или ключевых слов."
+      }
+    },
+    "footer-cta": {
+      "title": {
+        "en": "Footer CTA",
+        "ru": "Призыв над подвалом"
+      },
+      "description": {
+        "en": "Final conversion block above the footer.",
+        "ru": "Финальный блок конверсии над подвалом."
+      }
+    },
+    "awards": {
+      "title": {
+        "en": "Awards",
+        "ru": "Награды"
+      },
+      "description": {
+        "en": "Recognition badges and accomplishments.",
+        "ru": "Значки признания и достижений."
+      }
+    },
+    "product-card": {
+      "title": {
+        "en": "Product Card",
+        "ru": "Карточка товара"
+      },
+      "description": {
+        "en": "Compact product summary with media, price, and action.",
+        "ru": "Краткое описание товара с медиа, ценой и действием."
+      }
+    },
+    "product-gallery": {
+      "title": {
+        "en": "Product Gallery",
+        "ru": "Галерея товара"
+      },
+      "description": {
+        "en": "Media viewer for product imagery and variants.",
+        "ru": "Просмотр медиа товара и вариантов."
+      }
+    },
+    "cart": {
+      "title": {
+        "en": "Cart",
+        "ru": "Корзина"
+      },
+      "description": {
+        "en": "Editable basket of selected products.",
+        "ru": "Редактируемая корзина выбранных товаров."
+      }
+    },
+    "checkout": {
+      "title": {
+        "en": "Checkout",
+        "ru": "Оформление заказа"
+      },
+      "description": {
+        "en": "Multi-step purchase flow to payment confirmation.",
+        "ru": "Многошаговый поток покупки до подтверждения оплаты."
+      }
+    },
+    "wishlist": {
+      "title": {
+        "en": "Wishlist",
+        "ru": "Избранное"
+      },
+      "description": {
+        "en": "Saved products for later consideration.",
+        "ru": "Сохранённые товары для рассмотрения позже."
+      }
+    },
+    "reviews": {
+      "title": {
+        "en": "Reviews",
+        "ru": "Отзывы о товаре"
+      },
+      "description": {
+        "en": "Customer ratings and written feedback.",
+        "ru": "Оценки покупателей и текстовые отзывы."
+      }
+    },
+    "catalog": {
+      "title": {
+        "en": "Catalog",
+        "ru": "Каталог"
+      },
+      "description": {
+        "en": "Browsable product collection with filters.",
+        "ru": "Просматриваемая коллекция товаров с фильтрами."
+      }
+    },
+    "categories": {
+      "title": {
+        "en": "Categories",
+        "ru": "Категории"
+      },
+      "description": {
+        "en": "Taxonomy landing for commerce navigation.",
+        "ru": "Таксономическая посадочная страница для коммерческой навигации."
+      }
+    },
+    "mini-cart": {
+      "title": {
+        "en": "Mini Cart",
+        "ru": "Мини-корзина"
+      },
+      "description": {
+        "en": "Quick cart drawer without leaving the page.",
+        "ru": "Быстрая корзина-ящик без ухода со страницы."
+      }
+    },
+    "variant-picker": {
+      "title": {
+        "en": "Variant Picker",
+        "ru": "Выбор варианта"
+      },
+      "description": {
+        "en": "Options selector for size, color, and configuration.",
+        "ru": "Выбор размера, цвета и конфигурации."
+      }
+    },
+    "quick-view": {
+      "title": {
+        "en": "Quick View",
+        "ru": "Быстрый просмотр"
+      },
+      "description": {
+        "en": "Lightweight product preview overlay.",
+        "ru": "Лёгкий оверлей предпросмотра товара."
+      }
+    },
+    "related-products": {
+      "title": {
+        "en": "Related Products",
+        "ru": "Похожие товары"
+      },
+      "description": {
+        "en": "Recommendations adjacent to a product.",
+        "ru": "Рекомендации рядом с товаром."
+      }
+    },
+    "recently-viewed": {
+      "title": {
+        "en": "Recently Viewed",
+        "ru": "Недавно просмотренные"
+      },
+      "description": {
+        "en": "History of browsed products.",
+        "ru": "История просмотренных товаров."
+      }
+    },
+    "order-summary": {
+      "title": {
+        "en": "Order Summary",
+        "ru": "Сводка заказа"
+      },
+      "description": {
+        "en": "Totals, taxes, and discounts before payment.",
+        "ru": "Итоги, налоги и скидки перед оплатой."
+      }
+    },
+    "promo-code": {
+      "title": {
+        "en": "Promo Code",
+        "ru": "Промокод"
+      },
+      "description": {
+        "en": "Discount code entry and validation.",
+        "ru": "Ввод и проверка кода скидки."
+      }
+    },
+    "shipping-selector": {
+      "title": {
+        "en": "Shipping Selector",
+        "ru": "Выбор доставки"
+      },
+      "description": {
+        "en": "Delivery method and address choices.",
+        "ru": "Выбор способа доставки и адреса."
+      }
+    },
+    "payment-methods": {
+      "title": {
+        "en": "Payment Methods",
+        "ru": "Способы оплаты"
+      },
+      "description": {
+        "en": "Selectable payment instruments and wallets.",
+        "ru": "Выбор платёжных инструментов и кошельков."
+      }
+    },
+    "size-guide": {
+      "title": {
+        "en": "Size Guide",
+        "ru": "Таблица размеров"
+      },
+      "description": {
+        "en": "Sizing reference for apparel and physical goods.",
+        "ru": "Справка по размерам для одежды и физических товаров."
+      }
+    },
+    "stock-badge": {
+      "title": {
+        "en": "Stock Badge",
+        "ru": "Значок наличия"
+      },
+      "description": {
+        "en": "Availability indicator on cards and PDPs.",
+        "ru": "Индикатор наличия на карточках и страницах товара."
+      }
+    },
+    "bundle-offer": {
+      "title": {
+        "en": "Bundle Offer",
+        "ru": "Набор товаров"
+      },
+      "description": {
+        "en": "Grouped products sold together.",
+        "ru": "Группа товаров, продаваемых вместе."
+      }
+    },
+    "order-tracking": {
+      "title": {
+        "en": "Order Tracking",
+        "ru": "Отслеживание заказа"
+      },
+      "description": {
+        "en": "Shipment status timeline for customers.",
+        "ru": "Таймлайн статуса доставки для клиентов."
+      }
+    },
+    "returns-form": {
+      "title": {
+        "en": "Returns Form",
+        "ru": "Форма возврата"
+      },
+      "description": {
+        "en": "Post-purchase return initiation flow.",
+        "ru": "Поток инициации возврата после покупки."
+      }
+    },
+    "compare-products": {
+      "title": {
+        "en": "Compare Products",
+        "ru": "Сравнение товаров"
+      },
+      "description": {
+        "en": "Attribute comparison across selected items.",
+        "ru": "Сравнение атрибутов выбранных позиций."
+      }
+    },
+    "gift-card": {
+      "title": {
+        "en": "Gift Card",
+        "ru": "Подарочная карта"
+      },
+      "description": {
+        "en": "Digital or physical gift purchase pattern.",
+        "ru": "Паттерн покупки цифровой или физической подарочной карты."
+      }
+    },
+    "article": {
+      "title": {
+        "en": "Article",
+        "ru": "Статья"
+      },
+      "description": {
+        "en": "Long-form editorial layout with reading rhythm.",
+        "ru": "Длинная редакционная вёрстка с ритмом чтения."
+      }
+    },
+    "documentation": {
+      "title": {
+        "en": "Documentation",
+        "ru": "Документация"
+      },
+      "description": {
+        "en": "Structured reference with nav, TOC, and sections.",
+        "ru": "Структурированный справочник с навигацией, оглавлением и секциями."
+      }
+    },
+    "knowledge-base": {
+      "title": {
+        "en": "Knowledge Base",
+        "ru": "База знаний"
+      },
+      "description": {
+        "en": "Searchable help center of articles and guides.",
+        "ru": "Поисковый центр помощи со статьями и руководствами."
+      }
+    },
+    "code-block": {
+      "title": {
+        "en": "Code Block",
+        "ru": "Блок кода"
+      },
+      "description": {
+        "en": "Syntax-ready code presentation with copy action.",
+        "ru": "Представление кода с подсветкой и копированием."
+      }
+    },
+    "table": {
+      "title": {
+        "en": "Table",
+        "ru": "Таблица"
+      },
+      "description": {
+        "en": "Tabular data presentation for specs and comparisons.",
+        "ru": "Табличное представление данных для спецификаций и сравнений."
+      }
+    },
+    "charts": {
+      "title": {
+        "en": "Charts",
+        "ru": "Диаграммы"
+      },
+      "description": {
+        "en": "Visual data encoding for reports and storytelling.",
+        "ru": "Визуальное кодирование данных для отчётов и историй."
+      }
+    },
+    "quote": {
+      "title": {
+        "en": "Quote",
+        "ru": "Цитата"
+      },
+      "description": {
+        "en": "Emphasized excerpt or pull quote.",
+        "ru": "Выделенный отрывок или врезка."
+      }
+    },
+    "image-gallery": {
+      "title": {
+        "en": "Image Gallery",
+        "ru": "Галерея изображений"
+      },
+      "description": {
+        "en": "Content-focused media browsing experience.",
+        "ru": "Просмотр медиа с фокусом на контенте."
+      }
+    },
+    "video": {
+      "title": {
+        "en": "Video",
+        "ru": "Видео"
+      },
+      "description": {
+        "en": "Embedded or native video player block.",
+        "ru": "Блок встроенного или нативного видеоплеера."
+      }
+    },
+    "callout": {
+      "title": {
+        "en": "Callout",
+        "ru": "Выноска"
+      },
+      "description": {
+        "en": "Highlighted note, tip, or warning in prose.",
+        "ru": "Выделенная заметка, совет или предупреждение в тексте."
+      }
+    },
+    "author-bio": {
+      "title": {
+        "en": "Author Bio",
+        "ru": "Об авторе"
+      },
+      "description": {
+        "en": "Writer identity block under articles.",
+        "ru": "Блок идентичности автора под статьями."
+      }
+    },
+    "related-articles": {
+      "title": {
+        "en": "Related Articles",
+        "ru": "Похожие статьи"
+      },
+      "description": {
+        "en": "Next-read suggestions after content.",
+        "ru": "Предложения следующего чтения после контента."
+      }
+    },
+    "footnotes": {
+      "title": {
+        "en": "Footnotes",
+        "ru": "Сноски"
+      },
+      "description": {
+        "en": "Reference notes linked from body text.",
+        "ru": "Справочные примечания, связанные с текстом."
+      }
+    },
+    "definition-list": {
+      "title": {
+        "en": "Definition List",
+        "ru": "Список определений"
+      },
+      "description": {
+        "en": "Term and description pairs for glossaries.",
+        "ru": "Пары термин–описание для глоссариев."
+      }
+    },
+    "reading-progress": {
+      "title": {
+        "en": "Reading Progress",
+        "ru": "Прогресс чтения"
+      },
+      "description": {
+        "en": "Scroll progress indicator for long reads.",
+        "ru": "Индикатор прогресса прокрутки для длинных текстов."
+      }
+    },
+    "tag-cloud": {
+      "title": {
+        "en": "Tag Cloud",
+        "ru": "Облако тегов"
+      },
+      "description": {
+        "en": "Weighted collection of topical tags.",
+        "ru": "Взвешенная коллекция тематических тегов."
+      }
+    },
+    "changelog": {
+      "title": {
+        "en": "Changelog",
+        "ru": "Журнал изменений"
+      },
+      "description": {
+        "en": "Versioned list of product changes.",
+        "ru": "Версионированный список изменений продукта."
+      }
+    },
+    "glossary": {
+      "title": {
+        "en": "Glossary",
+        "ru": "Глоссарий"
+      },
+      "description": {
+        "en": "Alphabetized definitions for domain terms.",
+        "ru": "Алфавитные определения предметных терминов."
+      }
+    },
+    "embed": {
+      "title": {
+        "en": "Embed",
+        "ru": "Встраивание"
+      },
+      "description": {
+        "en": "Third-party content frame with safe presentation.",
+        "ru": "Фрейм стороннего контента с безопасным представлением."
+      }
+    },
+    "audio-player": {
+      "title": {
+        "en": "Audio Player",
+        "ru": "Аудиоплеер"
+      },
+      "description": {
+        "en": "Controls for podcast or sound content.",
+        "ru": "Элементы управления для подкаста или звука."
+      }
+    },
+    "series-nav": {
+      "title": {
+        "en": "Series Nav",
+        "ru": "Навигация по серии"
+      },
+      "description": {
+        "en": "Navigation across a multi-part content series.",
+        "ru": "Навигация по многочастной серии контента."
+      }
+    },
+    "spec-sheet": {
+      "title": {
+        "en": "Spec Sheet",
+        "ru": "Спецификация"
+      },
+      "description": {
+        "en": "Dense technical attributes in readable form.",
+        "ru": "Плотные технические атрибуты в читаемой форме."
+      }
+    },
+    "overview": {
+      "title": {
+        "en": "Overview",
+        "ru": "Обзор"
+      },
+      "description": {
+        "en": "High-level dashboard landing with key widgets.",
+        "ru": "Посадочная страница дашборда с ключевыми виджетами."
+      }
+    },
+    "kpi-cards": {
+      "title": {
+        "en": "KPI Cards",
+        "ru": "Карточки показателей"
+      },
+      "description": {
+        "en": "Metric tiles for performance at a glance.",
+        "ru": "Плитки метрик для обзора производительности."
+      }
+    },
+    "activity-feed": {
+      "title": {
+        "en": "Activity Feed",
+        "ru": "Лента активности"
+      },
+      "description": {
+        "en": "Chronological stream of system events.",
+        "ru": "Хронологический поток системных событий."
+      }
+    },
+    "data-table": {
+      "title": {
+        "en": "Data Table",
+        "ru": "Таблица данных"
+      },
+      "description": {
+        "en": "Dense operational table with sorting and actions.",
+        "ru": "Плотная операционная таблица с сортировкой и действиями."
+      }
+    },
+    "filters-bar": {
+      "title": {
+        "en": "Filters Bar",
+        "ru": "Панель фильтров"
+      },
+      "description": {
+        "en": "Dashboard-level refinement controls.",
+        "ru": "Элементы уточнения на уровне дашборда."
+      }
+    },
+    "date-range": {
+      "title": {
+        "en": "Date Range",
+        "ru": "Диапазон дат"
+      },
+      "description": {
+        "en": "Temporal scope picker for analytics views.",
+        "ru": "Выбор временного диапазона для аналитики."
+      }
+    },
+    "chart-panel": {
+      "title": {
+        "en": "Chart Panel",
+        "ru": "Панель диаграммы"
+      },
+      "description": {
+        "en": "Contained chart with legend and controls.",
+        "ru": "Диаграмма в контейнере с легендой и элементами управления."
+      }
+    },
+    "widget-grid": {
+      "title": {
+        "en": "Widget Grid",
+        "ru": "Сетка виджетов"
+      },
+      "description": {
+        "en": "Rearrangeable modules on a dashboard canvas.",
+        "ru": "Переставляемые модули на холсте дашборда."
+      }
+    },
+    "user-table": {
+      "title": {
+        "en": "User Table",
+        "ru": "Таблица пользователей"
+      },
+      "description": {
+        "en": "Admin listing of people and permissions.",
+        "ru": "Административный список людей и прав."
+      }
+    },
+    "settings-nav": {
+      "title": {
+        "en": "Settings Nav",
+        "ru": "Навигация настроек"
+      },
+      "description": {
+        "en": "Secondary navigation for configuration areas.",
+        "ru": "Вторичная навигация для областей конфигурации."
+      }
+    },
+    "alert-banner": {
+      "title": {
+        "en": "Alert Banner",
+        "ru": "Баннер предупреждения"
+      },
+      "description": {
+        "en": "Persistent system status across the dashboard.",
+        "ru": "Постоянный системный статус на дашборде."
+      }
+    },
+    "audit-log": {
+      "title": {
+        "en": "Audit Log",
+        "ru": "Журнал аудита"
+      },
+      "description": {
+        "en": "Immutable history of sensitive actions.",
+        "ru": "Неизменяемая история чувствительных действий."
+      }
+    },
+    "empty-dashboard": {
+      "title": {
+        "en": "Empty Dashboard",
+        "ru": "Пустой дашборд"
+      },
+      "description": {
+        "en": "First-run state before data exists.",
+        "ru": "Состояние первого запуска до появления данных."
+      }
+    },
+    "export-menu": {
+      "title": {
+        "en": "Export Menu",
+        "ru": "Меню экспорта"
+      },
+      "description": {
+        "en": "Download and share options for reports.",
+        "ru": "Варианты скачивания и обмена отчётами."
+      }
+    },
+    "saved-views": {
+      "title": {
+        "en": "Saved Views",
+        "ru": "Сохранённые виды"
+      },
+      "description": {
+        "en": "Named filter and layout presets.",
+        "ru": "Именованные пресеты фильтров и макетов."
+      }
+    },
+    "status-board": {
+      "title": {
+        "en": "Status Board",
+        "ru": "Доска статусов"
+      },
+      "description": {
+        "en": "Operational states across entities or services.",
+        "ru": "Операционные состояния сущностей или сервисов."
+      }
+    },
+    "resource-list": {
+      "title": {
+        "en": "Resource List",
+        "ru": "Список ресурсов"
+      },
+      "description": {
+        "en": "Inventory of projects, files, or assets.",
+        "ru": "Инвентарь проектов, файлов или активов."
+      }
+    },
+    "usage-meter": {
+      "title": {
+        "en": "Usage Meter",
+        "ru": "Индикатор использования"
+      },
+      "description": {
+        "en": "Quota and consumption visualization.",
+        "ru": "Визуализация квоты и потребления."
+      }
+    },
+    "permission-matrix": {
+      "title": {
+        "en": "Permission Matrix",
+        "ru": "Матрица прав"
+      },
+      "description": {
+        "en": "Role-to-capability mapping interface.",
+        "ru": "Сопоставление ролей и возможностей."
+      }
+    },
+    "drilldown": {
+      "title": {
+        "en": "Drilldown",
+        "ru": "Детализация"
+      },
+      "description": {
+        "en": "Progressive detail from summary to record.",
+        "ru": "Прогрессивная детализация от сводки к записи."
+      }
+    },
+    "input": {
+      "title": {
+        "en": "Input",
+        "ru": "Поле ввода"
+      },
+      "description": {
+        "en": "Single-line text field with label and states.",
+        "ru": "Однострочное текстовое поле с меткой и состояниями."
+      }
+    },
+    "textarea": {
+      "title": {
+        "en": "Textarea",
+        "ru": "Многострочное поле"
+      },
+      "description": {
+        "en": "Multi-line text entry for longer content.",
+        "ru": "Многострочный ввод для длинного текста."
+      }
+    },
+    "checkbox": {
+      "title": {
+        "en": "Checkbox",
+        "ru": "Флажок"
+      },
+      "description": {
+        "en": "Binary or multi-select option control.",
+        "ru": "Элемент бинарного или множественного выбора."
+      }
+    },
+    "radio": {
+      "title": {
+        "en": "Radio",
+        "ru": "Переключатель"
+      },
+      "description": {
+        "en": "Single-choice option within a group.",
+        "ru": "Одиночный выбор внутри группы."
+      }
+    },
+    "toggle": {
+      "title": {
+        "en": "Toggle",
+        "ru": "Тумблер"
+      },
+      "description": {
+        "en": "Immediate on/off switch for settings.",
+        "ru": "Мгновенный переключатель вкл/выкл для настроек."
+      }
+    },
+    "select": {
+      "title": {
+        "en": "Select",
+        "ru": "Выпадающий список"
+      },
+      "description": {
+        "en": "Dropdown choice from a predefined list.",
+        "ru": "Выпадающий выбор из заданного списка."
+      }
+    },
+    "autocomplete": {
+      "title": {
+        "en": "Autocomplete",
+        "ru": "Автодополнение"
+      },
+      "description": {
+        "en": "Suggest-as-you-type selection field.",
+        "ru": "Поле выбора с подсказками по мере ввода."
+      }
+    },
+    "date-picker": {
+      "title": {
+        "en": "Date Picker",
+        "ru": "Выбор даты"
+      },
+      "description": {
+        "en": "Calendar-assisted date selection.",
+        "ru": "Выбор даты с помощью календаря."
+      }
+    },
+    "uploader": {
+      "title": {
+        "en": "Uploader",
+        "ru": "Загрузчик файлов"
+      },
+      "description": {
+        "en": "File selection and upload progress pattern.",
+        "ru": "Выбор файла и прогресс загрузки."
+      }
+    },
+    "stepper": {
+      "title": {
+        "en": "Stepper",
+        "ru": "Пошаговая форма"
+      },
+      "description": {
+        "en": "Multi-step form progress and navigation.",
+        "ru": "Прогресс и навигация многошаговой формы."
+      }
+    },
+    "form-group": {
+      "title": {
+        "en": "Form Group",
+        "ru": "Группа формы"
+      },
+      "description": {
+        "en": "Label, control, and helper text composition.",
+        "ru": "Композиция метки, контрола и подсказки."
+      }
+    },
+    "helper-text": {
+      "title": {
+        "en": "Helper Text",
+        "ru": "Подсказка поля"
+      },
+      "description": {
+        "en": "Supporting guidance under a field.",
+        "ru": "Вспомогательное пояснение под полем."
+      }
+    },
+    "error-message": {
+      "title": {
+        "en": "Error Message",
+        "ru": "Сообщение об ошибке"
+      },
+      "description": {
+        "en": "Inline validation feedback for a field.",
+        "ru": "Встроенная обратная связь валидации поля."
+      }
+    },
+    "multi-select": {
+      "title": {
+        "en": "Multi Select",
+        "ru": "Множественный выбор"
+      },
+      "description": {
+        "en": "Select multiple values from a list.",
+        "ru": "Выбор нескольких значений из списка."
+      }
+    },
+    "slider": {
+      "title": {
+        "en": "Slider",
+        "ru": "Ползунок"
+      },
+      "description": {
+        "en": "Continuous or stepped numeric input.",
+        "ru": "Непрерывный или ступенчатый числовой ввод."
+      }
+    },
+    "rating": {
+      "title": {
+        "en": "Rating",
+        "ru": "Рейтинг"
+      },
+      "description": {
+        "en": "Star or score input for qualitative feedback.",
+        "ru": "Ввод оценки звёздами или баллами."
+      }
+    },
+    "tag-input": {
+      "title": {
+        "en": "Tag Input",
+        "ru": "Ввод тегов"
+      },
+      "description": {
+        "en": "Create and manage a list of tags.",
+        "ru": "Создание и управление списком тегов."
+      }
+    },
+    "password-field": {
+      "title": {
+        "en": "Password Field",
+        "ru": "Поле пароля"
+      },
+      "description": {
+        "en": "Secure text entry with reveal control.",
+        "ru": "Безопасный ввод текста с показом пароля."
+      }
+    },
+    "otp": {
+      "title": {
+        "en": "OTP",
+        "ru": "Одноразовый код"
+      },
+      "description": {
+        "en": "One-time passcode entry pattern.",
+        "ru": "Паттерн ввода одноразового кода."
+      }
+    },
+    "phone-input": {
+      "title": {
+        "en": "Phone Input",
+        "ru": "Поле телефона"
+      },
+      "description": {
+        "en": "Localized telephone number entry.",
+        "ru": "Локализованный ввод номера телефона."
+      }
+    },
+    "color-picker": {
+      "title": {
+        "en": "Color Picker",
+        "ru": "Выбор цвета"
+      },
+      "description": {
+        "en": "Visual selection of a color value.",
+        "ru": "Визуальный выбор значения цвета."
+      }
+    },
+    "search-input": {
+      "title": {
+        "en": "Search Input",
+        "ru": "Поле поиска"
+      },
+      "description": {
+        "en": "Field optimized for query submission.",
+        "ru": "Поле, оптимизированное для отправки запроса."
+      }
+    },
+    "toast": {
+      "title": {
+        "en": "Toast",
+        "ru": "Тост"
+      },
+      "description": {
+        "en": "Brief ephemeral confirmation at the viewport edge.",
+        "ru": "Краткое временное подтверждение у края экрана."
+      }
+    },
+    "notification": {
+      "title": {
+        "en": "Notification",
+        "ru": "Уведомление"
+      },
+      "description": {
+        "en": "Persistent or semi-persistent system message.",
+        "ru": "Постоянное или полупостоянное системное сообщение."
+      }
+    },
+    "dialog": {
+      "title": {
+        "en": "Dialog",
+        "ru": "Диалог"
+      },
+      "description": {
+        "en": "Focused conversational prompt requiring a decision.",
+        "ru": "Сфокусированный диалог, требующий решения."
+      }
+    },
+    "modal": {
+      "title": {
+        "en": "Modal",
+        "ru": "Модальное окно"
+      },
+      "description": {
+        "en": "Blocking overlay for critical tasks or details.",
+        "ru": "Блокирующий оверлей для критичных задач или деталей."
+      }
+    },
+    "tooltip": {
+      "title": {
+        "en": "Tooltip",
+        "ru": "Подсказка"
+      },
+      "description": {
+        "en": "Short contextual hint on hover or focus.",
+        "ru": "Краткая контекстная подсказка при наведении или фокусе."
+      }
+    },
+    "popover": {
+      "title": {
+        "en": "Popover",
+        "ru": "Всплывающая панель"
+      },
+      "description": {
+        "en": "Rich floating panel anchored to a control.",
+        "ru": "Богатая плавающая панель, привязанная к контролу."
+      }
+    },
+    "progress": {
+      "title": {
+        "en": "Progress",
+        "ru": "Прогресс"
+      },
+      "description": {
+        "en": "Determinate or indeterminate task progress.",
+        "ru": "Определённый или неопределённый прогресс задачи."
+      }
+    },
+    "skeleton": {
+      "title": {
+        "en": "Skeleton",
+        "ru": "Скелетон"
+      },
+      "description": {
+        "en": "Placeholder shapes while content loads.",
+        "ru": "Плейсхолдеры форм пока контент загружается."
+      }
+    },
+    "empty-state": {
+      "title": {
+        "en": "Empty State",
+        "ru": "Пустое состояние"
+      },
+      "description": {
+        "en": "Helpful composition when there is no data.",
+        "ru": "Полезная композиция, когда данных нет."
+      }
+    },
+    "error-state": {
+      "title": {
+        "en": "Error State",
+        "ru": "Состояние ошибки"
+      },
+      "description": {
+        "en": "Recovery-oriented presentation of failure.",
+        "ru": "Представление сбоя с акцентом на восстановление."
+      }
+    },
+    "success-state": {
+      "title": {
+        "en": "Success State",
+        "ru": "Состояние успеха"
+      },
+      "description": {
+        "en": "Clear confirmation after a completed action.",
+        "ru": "Ясное подтверждение после завершённого действия."
+      }
+    },
+    "banner-alert": {
+      "title": {
+        "en": "Banner Alert",
+        "ru": "Баннер-оповещение"
+      },
+      "description": {
+        "en": "Page-level alert with severity and action.",
+        "ru": "Оповещение уровня страницы с важностью и действием."
+      }
+    },
+    "inline-validation": {
+      "title": {
+        "en": "Inline Validation",
+        "ru": "Встроенная валидация"
+      },
+      "description": {
+        "en": "Field-level feedback during form entry.",
+        "ru": "Обратная связь уровня поля при заполнении формы."
+      }
+    },
+    "confirm-dialog": {
+      "title": {
+        "en": "Confirm Dialog",
+        "ru": "Диалог подтверждения"
+      },
+      "description": {
+        "en": "Explicit confirmation before destructive actions.",
+        "ru": "Явное подтверждение перед разрушительными действиями."
+      }
+    },
+    "loading-spinner": {
+      "title": {
+        "en": "Loading Spinner",
+        "ru": "Индикатор загрузки"
+      },
+      "description": {
+        "en": "Compact busy indicator for short waits.",
+        "ru": "Компактный индикатор занятости для коротких ожиданий."
+      }
+    },
+    "badge": {
+      "title": {
+        "en": "Badge",
+        "ru": "Значок"
+      },
+      "description": {
+        "en": "Compact status or count indicator.",
+        "ru": "Компактный индикатор статуса или счётчика."
+      }
+    },
+    "snackbar": {
+      "title": {
+        "en": "Snackbar",
+        "ru": "Снекбар"
+      },
+      "description": {
+        "en": "Actionable temporary message bar.",
+        "ru": "Временная полоса сообщения с действием."
+      }
+    },
+    "status-dot": {
+      "title": {
+        "en": "Status Dot",
+        "ru": "Точка статуса"
+      },
+      "description": {
+        "en": "Minimal presence or health indicator.",
+        "ru": "Минимальный индикатор присутствия или здоровья."
+      }
+    },
+    "accordion": {
+      "title": {
+        "en": "Accordion",
+        "ru": "Аккордеон"
+      },
+      "description": {
+        "en": "Stacked expandable sections for dense content.",
+        "ru": "Стопка раскрываемых секций для плотного контента."
+      }
+    },
+    "data-table-utility": {
+      "title": {
+        "en": "Data Table Utility",
+        "ru": "Утилитарная таблица"
+      },
+      "description": {
+        "en": "Utility table with selection and bulk actions.",
+        "ru": "Утилитарная таблица с выбором и массовыми действиями."
+      }
+    },
+    "tree": {
+      "title": {
+        "en": "Tree",
+        "ru": "Дерево"
+      },
+      "description": {
+        "en": "Hierarchical expandable node structure.",
+        "ru": "Иерархическая раскрываемая структура узлов."
+      }
+    },
+    "calendar": {
+      "title": {
+        "en": "Calendar",
+        "ru": "Календарь"
+      },
+      "description": {
+        "en": "Month view for events and availability.",
+        "ru": "Месячный вид для событий и доступности."
+      }
+    },
+    "kanban": {
+      "title": {
+        "en": "Kanban",
+        "ru": "Канбан"
+      },
+      "description": {
+        "en": "Column board for workflow states.",
+        "ru": "Колоночная доска для состояний рабочего процесса."
+      }
+    },
+    "chat": {
+      "title": {
+        "en": "Chat",
+        "ru": "Чат"
+      },
+      "description": {
+        "en": "Conversational message stream for support or collab.",
+        "ru": "Поток сообщений для поддержки или совместной работы."
+      }
+    },
+    "utility-timeline": {
+      "title": {
+        "en": "Utility Timeline",
+        "ru": "Утилитарный таймлайн"
+      },
+      "description": {
+        "en": "Event chronology for activity and history.",
+        "ru": "Хронология событий для активности и истории."
+      }
+    },
+    "metrics": {
+      "title": {
+        "en": "Metrics",
+        "ru": "Метрики"
+      },
+      "description": {
+        "en": "Compact measurement cards for utilities and ops.",
+        "ru": "Компактные карточки измерений для утилит и операций."
+      }
+    },
+    "maps": {
+      "title": {
+        "en": "Maps",
+        "ru": "Карты"
+      },
+      "description": {
+        "en": "Geographic visualization and location selection.",
+        "ru": "Географическая визуализация и выбор локации."
+      }
+    },
+    "cookie-banner": {
+      "title": {
+        "en": "Cookie Banner",
+        "ru": "Баннер cookies"
+      },
+      "description": {
+        "en": "Consent and preference capture for privacy.",
+        "ru": "Сбор согласия и предпочтений для конфиденциальности."
+      }
+    },
+    "divider": {
+      "title": {
+        "en": "Divider",
+        "ru": "Разделитель"
+      },
+      "description": {
+        "en": "Subtle separation between content groups.",
+        "ru": "Тонкое разделение между группами контента."
+      }
+    },
+    "avatar": {
+      "title": {
+        "en": "Avatar",
+        "ru": "Аватар"
+      },
+      "description": {
+        "en": "User or entity identity mark.",
+        "ru": "Знак идентичности пользователя или сущности."
+      }
+    },
+    "avatar-group": {
+      "title": {
+        "en": "Avatar Group",
+        "ru": "Группа аватаров"
+      },
+      "description": {
+        "en": "Stacked identities for shared ownership.",
+        "ru": "Стопка идентичностей для совместного владения."
+      }
+    },
+    "chip": {
+      "title": {
+        "en": "Chip",
+        "ru": "Чип"
+      },
+      "description": {
+        "en": "Compact removable or selectable token.",
+        "ru": "Компактный удаляемый или выбираемый токен."
+      }
+    },
+    "drawer": {
+      "title": {
+        "en": "Drawer",
+        "ru": "Выдвижная панель"
+      },
+      "description": {
+        "en": "Side panel for secondary tasks.",
+        "ru": "Боковая панель для вторичных задач."
+      }
+    },
+    "sheet": {
+      "title": {
+        "en": "Sheet",
+        "ru": "Нижний лист"
+      },
+      "description": {
+        "en": "Bottom or modal sheet for mobile tasks.",
+        "ru": "Нижний или модальный лист для мобильных задач."
+      }
+    },
+    "back-to-top": {
+      "title": {
+        "en": "Back to Top",
+        "ru": "Наверх"
+      },
+      "description": {
+        "en": "Shortcut returning to the page start.",
+        "ru": "Ярлык возврата к началу страницы."
+      }
+    },
+    "split-pane": {
+      "title": {
+        "en": "Split Pane",
+        "ru": "Разделённая панель"
+      },
+      "description": {
+        "en": "Resizable dual-panel workspace.",
+        "ru": "Изменяемое двухпанельное рабочее пространство."
+      }
+    },
+    "theme-switcher": {
+      "title": {
+        "en": "Theme Switcher",
+        "ru": "Переключатель темы"
+      },
+      "description": {
+        "en": "Control for light and dark appearance.",
+        "ru": "Элемент управления светлым и тёмным оформлением."
+      }
+    },
+    "scroll-spy": {
+      "title": {
+        "en": "Scroll Spy",
+        "ru": "Отслеживание прокрутки"
+      },
+      "description": {
+        "en": "Sync navigation with scroll position.",
+        "ru": "Синхронизация навигации с позицией прокрутки."
+      }
+    }
+  }
+}

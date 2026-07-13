@@ -1,0 +1,326 @@
+/* motion-demos.css — interactive LIM Motion Language examples */
+
+.motion-lab {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+  margin: var(--space-5) 0;
+}
+
+.motion-lab__bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-subtle);
+}
+
+.motion-lab__title {
+  font-size: var(--text-sm);
+  font-weight: 650;
+  color: var(--text-primary);
+}
+
+.motion-lab__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.motion-lab__stage {
+  min-height: 180px;
+  padding: var(--space-6);
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(180deg, var(--surface) 0%, var(--surface-subtle) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.motion-lab__desc {
+  padding: 12px 14px;
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  margin: 0;
+}
+
+.motion-lab__code {
+  border-top: 1px solid var(--border);
+  background: var(--code-bg);
+  color: var(--code-text);
+  display: none;
+}
+
+.motion-lab__code.is-open {
+  display: block;
+}
+
+.motion-lab__code-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.motion-lab__code pre {
+  margin: 0;
+  padding: var(--space-4);
+  overflow: auto;
+  max-height: 240px;
+  font-family: var(--lim-font-mono);
+  font-size: 0.8rem;
+  white-space: pre;
+}
+
+.motion-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: var(--space-4);
+}
+
+.motion-chip {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  border-radius: var(--radius-full);
+  min-height: 36px;
+  padding: 0 12px;
+  cursor: pointer;
+  font-size: var(--text-sm);
+}
+
+.motion-chip.is-active {
+  background: var(--accent);
+  border-color: transparent;
+  color: #fff;
+}
+
+.motion-chip:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.motion-dot {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--accent);
+}
+
+.motion-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.motion-pair__panel {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  background: var(--surface);
+  min-height: 140px;
+}
+
+.motion-pair__label {
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-3);
+}
+
+.motion-pair__label--bad {
+  color: var(--danger);
+}
+
+.motion-pair__label--good {
+  color: var(--success);
+}
+
+.motion-curve-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+
+.motion-curve {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 10px;
+  background: var(--surface);
+  text-align: center;
+}
+
+.motion-curve svg {
+  width: 100%;
+  height: 64px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.motion-curve button {
+  width: 100%;
+}
+
+.motion-track {
+  width: min(100%, 420px);
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  position: relative;
+}
+
+.motion-track__thumb {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent);
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(-50%, -50%);
+}
+
+.motion-stack {
+  display: grid;
+  gap: 10px;
+  width: min(100%, 280px);
+}
+
+.motion-stack span {
+  height: 14px;
+  border-radius: 6px;
+  background: var(--text-tertiary);
+  opacity: 0.35;
+  transform: translateY(12px);
+  opacity: 0;
+}
+
+.motion-flip {
+  width: min(100%, 360px);
+  display: grid;
+  gap: 12px;
+}
+
+.motion-flip__card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  padding: var(--space-4);
+  cursor: pointer;
+}
+
+.motion-flip__card.is-open {
+  padding: var(--space-5);
+}
+
+.motion-overlay-scene {
+  width: min(100%, 420px);
+  height: 180px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  position: relative;
+  overflow: hidden;
+}
+
+.motion-overlay-scene__page {
+  padding: 16px;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.motion-overlay-scene__panel {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 58%;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  transform: translateX(-105%);
+  padding: 16px;
+}
+
+.motion-overlay-scene.is-push .motion-overlay-scene__page {
+  transform: translateX(40%);
+}
+
+.motion-overlay-scene.is-open .motion-overlay-scene__panel {
+  transform: translateX(0);
+}
+
+.motion-arc-stage {
+  width: min(100%, 420px);
+  height: 160px;
+  position: relative;
+}
+
+.motion-arc-stage__ball {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent);
+  position: absolute;
+  left: 8%;
+  top: 70%;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin: var(--space-4) 0;
+}
+
+.why-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  background: var(--surface);
+}
+
+.why-card h3 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-md);
+}
+
+.why-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 900px) {
+  .motion-curve-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .motion-pair,
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-dot,
+  .motion-track__thumb,
+  .motion-stack span,
+  .motion-overlay-scene__panel,
+  .motion-overlay-scene__page,
+  .motion-arc-stage__ball,
+  .motion-flip__card {
+    transition: none !important;
+    animation: none !important;
+  }
+}

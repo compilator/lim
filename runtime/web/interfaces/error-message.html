@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Error Message — 1.0 · Interface Library v0.1</title>
+  <meta property="og:url" content="https://design.iprompter.ru/interfaces/error-message.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://design.iprompter.ru/interfaces/error-message.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Inline validation feedback for a field.">
+  <script>
+  try {
+    var t = localStorage.getItem("lim-theme");
+    if (!t) {
+      var legacy = localStorage.getItem("sil-theme");
+      if (legacy === "dark" || legacy === "light") {
+        t = legacy;
+        try { localStorage.setItem("lim-theme", legacy); localStorage.removeItem("sil-theme"); } catch (e2) {}
+      }
+    } else {
+      try { localStorage.removeItem("sil-theme"); } catch (e3) {}
+    }
+    if (t === "night" || t === "dark") document.documentElement.setAttribute("data-theme", "night");
+    else if (t === "day" || t === "light") document.documentElement.setAttribute("data-theme", "day");
+    else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.setAttribute("data-theme", "night");
+    else document.documentElement.setAttribute("data-theme", "day");
+    var lang = localStorage.getItem("lim-language");
+    if (lang === "ru" || lang === "en") document.documentElement.setAttribute("lang", lang);
+  } catch (e) { document.documentElement.setAttribute("data-theme", "day"); }
+  </script>
+  <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/typography.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/motion.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/interface-detail.css">
+  <link rel="stylesheet" href="../assets/css/demos.css">
+  <link rel="stylesheet" href="../assets/css/switches.css">
+  <link rel="stylesheet" href="../assets/css/logo.css">
+  <link rel="stylesheet" href="../assets/css/menu.css">
+  <link rel="stylesheet" href="../assets/css/lim-navigation.css">
+
+  <link rel="stylesheet" href="../assets/css/utilities.css">
+</head>
+<body data-pattern="error-message">
+<div class="progress" data-progress aria-hidden="true"></div>
+<header class="site-header" data-site-header>
+  <div class="site-header__inner">
+    <div class="site-header__lead">
+      <a href="../index.html" class="brand lim-logo" aria-label="LIM — Layered Interface Method" data-i18n-aria="meta.siteName">
+        <svg viewBox="560 155 900 370" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <path class="lim-logo__letter" d="M610 246 C614.971 246 619 250.029 619 255 V404 C619 404.331 618.98 404.658 618.945 404.98 C618.964 404.987 618.982 404.994 619 405 C619 408 618.697 415.197 624 420.5 C627 423.5 635 427 642.5 427 H823 C827.971 427 832 431.029 832 436 V445 H642 C641.896 445 641.793 444.995 641.689 444.991 C627.981 444.821 614.865 440.345 608 432.5 C601.875 425.5 601 413 601 405.5 C601 405.313 601.019 405.138 601.053 404.972 C601.018 404.652 601 404.328 601 404 V246 H610Z" fill="currentColor"/>
+    <path class="lim-logo__cursor lim-logo__cursor--rest" d="M935 246 C939.971 246 944 250.029 944 255 V436 C944 440.971 939.971 445 935 445 H926 V246 H935Z" fill="currentColor"/>
+    <path class="lim-logo__cursor lim-logo__cursor--active" d="M935 193 C939.971 193 944 197.029 944 202 V486 C944 490.971 939.971 495 935 495 H926 V193 H935Z" fill="currentColor"/>
+    <path class="lim-logo__letter" d="M1355.32 246.02 C1355.72 245.993 1356.13 245.993 1356.53 246.02 H1367 C1371.97 246.02 1376 250.05 1376 255.02 V435 C1376 439.97 1371.97 444 1367 444 H1358 V265.772 L1223.52 410.168 C1220.16 413.773 1214.52 413.973 1210.91 410.616 L1210.23 409.979 C1210.11 409.881 1210 409.779 1209.88 409.674 L1206.23 406.257 L1204.32 404.483 L1204.33 404.478 L1067 276.063 V435.02 C1067 439.991 1062.97 444.02 1058 444.02 H1049 V246.02 H1058 C1061.1 246.02 1063.83 247.588 1065.45 249.972 L1216.65 391.361 L1349.39 248.839 C1349.62 248.595 1349.86 248.367 1350.1 248.154 L1352 246.02 H1355.32Z" fill="currentColor"/>
+    <text class="lim-logo__version" x="1392" y="238">1.0</text>
+  </svg>
+      </a>
+</div>
+    <nav class="header-links header-links--center" aria-label="Primary" data-i18n-aria="navigation.primary">
+      <a href="../index.html" data-i18n="navigation.overview">Overview</a>
+      <a href="../documentation.html" data-i18n="navigation.documentation">Documentation</a>
+      <a href="../interface-library.html" data-i18n="navigation.libraryShort">Library</a>
+      <a href="../pages/research.html" class="is-research">
+        <span data-i18n="navigation.research">Research</span>
+        <span class="header-badge header-badge--progress" data-i18n="research.badge">In Progress</span>
+      </a>
+    </nav>
+    <div class="site-header__actions"><span data-lim-lang-switch class="lim-switches lim-switches--lang"></span>
+      <span data-lim-theme-switch-slot class="lim-switches lim-switches--theme"></span>
+      
+            <button type="button" class="lim-menu-btn" data-nav-toggle aria-controls="lim-menu" aria-expanded="false" data-i18n-aria="navigation.openNav" aria-label="Open navigation"></button>
+    </div>
+  </div>
+</header>
+<main class="detail-page" data-interface-detail></main>
+<footer class="site-footer"><div class="site-footer__inner"><span>Layered Interface Method v1.0 · Interface Library v0.1</span><span>Alexander Lim · 2026</span></div></footer>
+<script src="../assets/js/lim.js"></script>
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/catalog-localize.js"></script>
+<script src="../assets/js/interface-data.js"></script>
+<script src="../assets/js/pattern-content.js"></script>
+<script src="../assets/js/pattern-content-ru.js"></script>
+<script src="../assets/js/premium-patterns.js"></script>
+<script src="../assets/js/code-tabs.js"></script>
+<script src="../assets/js/demo-controls.js"></script>
+<script src="../assets/js/interface-detail.js"></script>
+<script src="../assets/js/theme.js"></script>
+<script src="../assets/js/switches.js"></script>
+<script src="../assets/js/scroll.js"></script>
+<script src="../assets/js/ai-prompt.js"></script>
+<script src="../assets/js/chapter-nav.js"></script>
+<script src="../assets/js/navigation.js"></script>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

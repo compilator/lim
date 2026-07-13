@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spatial Interface Language — Design System v1.0</title>
+<style>
+:root{--bg:#f5f5f7;--paper:#fff;--ink:#111113;--muted:#6e6e73;--line:rgba(17,17,19,.10);--blue:#0071e3;--radius:28px;--shadow:0 24px 80px rgba(0,0,0,.09)}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-sans-serif,"Segoe UI",Arial,sans-serif;line-height:1.45}
+a{color:inherit;text-decoration:none}.shell{width:min(1180px,calc(100% - 40px));margin:auto}.nav{position:sticky;top:0;z-index:20;background:rgba(245,245,247,.82);backdrop-filter:blur(24px);border-bottom:1px solid var(--line)}.nav .shell{height:56px;display:flex;align-items:center;justify-content:space-between;font-size:13px}.brand{font-weight:700}.navlinks{display:flex;gap:22px;color:var(--muted)}
+.hero{min-height:94vh;display:grid;place-items:center;padding:100px 0 70px;overflow:hidden}.hero-card{position:relative;min-height:680px;border-radius:42px;background:radial-gradient(circle at 70% 24%,rgba(93,165,255,.32),transparent 28%),radial-gradient(circle at 22% 76%,rgba(174,120,255,.25),transparent 30%),linear-gradient(145deg,#090a0e,#171923 58%,#0b0c10);color:#fff;box-shadow:var(--shadow);padding:72px;overflow:hidden}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:700;color:#92929a}.hero .eyebrow{color:#aeb2bf}.hero h1{font-size:clamp(56px,8vw,108px);letter-spacing:-.065em;line-height:.88;margin:26px 0 28px;max-width:850px}.hero p{font-size:24px;max-width:660px;color:#c9cad0;letter-spacing:-.02em}.orb{position:absolute;border-radius:50%;filter:blur(1px)}.orb.one{width:360px;height:360px;right:-40px;bottom:-80px;background:linear-gradient(145deg,#75a7ff,#7446d6);box-shadow:inset 20px 20px 50px rgba(255,255,255,.2),0 40px 120px rgba(81,93,255,.45)}.orb.two{width:120px;height:120px;right:270px;bottom:180px;background:rgba(255,255,255,.08);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.18)}.meta{position:absolute;left:72px;bottom:58px;font-size:13px;color:#9da0aa}.scroll{position:absolute;right:72px;bottom:58px;font-size:13px;color:#9da0aa}
+section{padding:92px 0}.section-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-bottom:46px}.section-head h2{font-size:clamp(42px,5vw,70px);letter-spacing:-.055em;line-height:.95;margin:0}.section-head p{font-size:20px;color:var(--muted);margin:8px 0 0;max-width:560px}.quote{font-size:clamp(34px,5vw,68px);line-height:1.02;letter-spacing:-.05em;padding:80px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.quote span{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.card{background:var(--paper);border:1px solid rgba(0,0,0,.05);border-radius:var(--radius);padding:32px;box-shadow:0 10px 40px rgba(0,0,0,.04);break-inside:avoid}.card h3{font-size:25px;letter-spacing:-.035em;margin:0 0 10px}.card p{color:var(--muted);margin:0}.span4{grid-column:span 4}.span6{grid-column:span 6}.span8{grid-column:span 8}.span12{grid-column:span 12}.num{font-size:12px;font-weight:700;color:#a0a0a5;margin-bottom:40px}.principle{min-height:290px;display:flex;flex-direction:column;justify-content:space-between}.principle .mark{font-size:56px;letter-spacing:-.07em;color:#d2d2d7}.dark{background:#111113;color:#fff}.dark p{color:#a9a9b0}.blue{background:#0878ed;color:#fff}.blue p{color:#d7e9ff}
+.demo{min-height:500px;position:relative;overflow:hidden}.demo-title{font-size:58px;line-height:.95;letter-spacing:-.06em;max-width:500px}.demo-copy{font-size:18px;color:var(--muted);max-width:430px}.device{position:absolute;width:44%;height:70%;right:6%;bottom:-8%;border-radius:44px;background:linear-gradient(145deg,#1b1c22,#050506);box-shadow:0 36px 90px rgba(0,0,0,.28),inset 0 0 0 2px rgba(255,255,255,.08);transform:rotate(-8deg)}.device:before{content:"";position:absolute;inset:8px;border-radius:36px;background:radial-gradient(circle at 50% 30%,#264d7e,#080b13 52%,#000);border:1px solid rgba(255,255,255,.1)}
+.palette{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:26px}.swatch{height:110px;border-radius:20px;padding:14px;font-size:12px;display:flex;align-items:flex-end}.type-demo{padding:54px}.type-demo .display{font-size:82px;line-height:.9;letter-spacing:-.07em}.type-demo .body{font-size:21px;color:var(--muted);margin-top:24px;max-width:600px}.spacing-bars{display:flex;align-items:end;gap:10px;height:180px;margin-top:30px}.spacing-bars i{display:block;width:38px;border-radius:10px 10px 0 0;background:#111}.spacing-bars i:nth-child(1){height:8px}.spacing-bars i:nth-child(2){height:16px}.spacing-bars i:nth-child(3){height:24px}.spacing-bars i:nth-child(4){height:40px}.spacing-bars i:nth-child(5){height:64px}.spacing-bars i:nth-child(6){height:96px}.spacing-bars i:nth-child(7){height:128px}
+.do-dont{display:grid;grid-template-columns:1fr 1fr;gap:18px}.label{font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:18px}.good .label{color:#248a3d}.bad .label{color:#d70015}.mock{height:250px;border-radius:24px;display:grid;place-items:center;text-align:center;padding:24px}.good .mock{background:#f5f5f7}.good .mock strong{font-size:36px;letter-spacing:-.05em}.bad .mock{background:linear-gradient(130deg,#ff00b8,#6937ff,#00e5ff);box-shadow:0 0 45px #b600ff}.bad .mock strong{font-size:36px;text-shadow:0 4px 20px #000;color:#fff}.bad .mock button{background:#000;color:#fff;border:3px solid #fff;box-shadow:0 10px 25px #000;padding:14px 30px;border-radius:8px}
+.checklist{counter-reset:item}.check{display:grid;grid-template-columns:60px 1fr;gap:18px;padding:25px 0;border-bottom:1px solid var(--line)}.check:before{counter-increment:item;content:counter(item,decimal-leading-zero);font-size:13px;color:#999}.check strong{display:block;font-size:20px;margin-bottom:5px}.check span{color:var(--muted)}
+.refs{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.ref{display:block;background:#fff;border-radius:28px;padding:30px;min-height:240px;border:1px solid var(--line);transition:.25s;break-inside:avoid}.ref:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.ref .site{font-size:12px;text-transform:uppercase;letter-spacing:.15em;color:#999}.ref h3{font-size:31px;letter-spacing:-.04em;margin:22px 0 8px}.ref p{color:var(--muted)}.ref .url{margin-top:28px;color:var(--blue);font-size:14px}.ref.source{background:#000;color:#fff}.ref.source p{color:#aaa}.ref.behance{background:linear-gradient(145deg,#3c6dff,#7e91e8);color:#fff}.ref.behance p{color:#e7ebff}.ref.linear{background:linear-gradient(145deg,#171719,#2b2844);color:#fff}.ref.linear p{color:#bfbccd}
+.prompt{background:#0b0b0d;color:#f5f5f7;border-radius:34px;padding:44px}.prompt pre{white-space:pre-wrap;margin:0;color:#c8c8cf;font:15px/1.65 ui-monospace,SFMono-Regular,Menlo,monospace}.footer{padding:70px 0 90px;color:#777;font-size:13px}.footer .shell{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:760px){.hero-card{padding:40px;min-height:650px}.meta{left:40px}.scroll{display:none}.section-head{grid-template-columns:1fr}.span4,.span6,.span8{grid-column:span 12}.refs,.do-dont{grid-template-columns:1fr}.navlinks{display:none}.device{opacity:.45;width:70%}}
+@media print{@page{size:A4;margin:14mm}body{background:#fff}.nav{display:none}.shell{width:100%}.hero{min-height:auto;padding:0}.hero-card{min-height:255mm;border-radius:0;box-shadow:none}.hero h1{font-size:76px}.hero p{font-size:20px}section{padding:40px 0;page-break-inside:avoid}.section-head h2{font-size:46px}.quote{font-size:42px}.card,.ref,.prompt{box-shadow:none}.refs{grid-template-columns:1fr 1fr}.footer{padding-bottom:0}}
+</style>
+
+<style>
+@media print{
+  @page{size:A4;margin:12mm}
+  body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .nav{display:none}
+  .shell{width:100%}
+  .hero{min-height:auto;padding:0 0 14mm}
+  .hero-card{min-height:245mm;border-radius:28px;padding:18mm;box-shadow:none}
+  section{padding:16mm 0;break-inside:auto}
+  .card,.ref,.check,.prompt,.quote{break-inside:avoid}
+  .section-head h2{font-size:38px}
+  .hero h1{font-size:68px}
+  .footer{padding:10mm 0}
+  a{color:inherit}
+}
+</style>
+  <link rel="stylesheet" href="assets/css/switches.css">
+</head>
+<body>
+<nav class="nav"><div class="shell"><div class="brand">Alexander Lim · Design Language</div><div class="navlinks"><a href="#principles">Принципы</a><a href="#system">Система</a><a href="#references">Референсы</a><a href="#prompt">Промпт</a></div></div></nav>
+<main>
+<section class="hero"><div class="shell"><div class="hero-card"><div class="eyebrow">Authorial design system · Version 1.0</div><h1>Spatial Interface<br>Language.</h1><p>Авторская система для интерфейсов, сайтов и цифровых продуктов, объединяющая ясность, пространство, кинематографичность и точность.</p><div class="orb one"></div><div class="orb two"></div><div class="meta">Создано для Alexander Lim · 2026</div><div class="scroll">Scroll to explore ↓</div></div></div></section>
+<section><div class="shell"><div class="quote">Интерфейс не должен пытаться впечатлить. <span>Он должен выглядеть так, будто другого решения просто не существовало.</span></div></div></section>
+<section id="principles"><div class="shell"><div class="section-head"><h2>Философия</h2><p>Это не имитация одной компании и не набор модных декоративных приёмов. Это синтез универсальных принципов: убрать лишнее, выстроить иерархию, дать контенту пространство и создать ощущение точности.</p></div><div class="grid">
+<div class="card span4 principle"><div><div class="num">01</div><h3>Смысл прежде декора</h3><p>Каждый элемент обязан усиливать сообщение, навигацию или эмоциональный фокус.</p></div><div class="mark">—</div></div>
+<div class="card span4 principle dark"><div><div class="num">02</div><h3>Один главный герой</h3><p>На экране всегда существует один доминирующий объект или тезис.</p></div><div class="mark">01</div></div>
+<div class="card span4 principle"><div><div class="num">03</div><h3>Воздух — материал</h3><p>Свободное пространство работает не меньше, чем текст, изображение или кнопка.</p></div><div class="mark">◎</div></div>
+<div class="card span6 principle blue"><div><div class="num">04</div><h3>Спокойная уверенность</h3><p>Премиальность не кричит. Она проявляется в пропорциях, ритме, качестве деталей и отсутствии суеты.</p></div><div class="mark">Quiet</div></div>
+<div class="card span6 principle"><div><div class="num">05</div><h3>Продукт как история</h3><p>Первый экран создаёт желание, следующие экраны постепенно раскрывают доказательства и детали.</p></div><div class="mark">→</div></div>
+</div></div></section>
+<section><div class="shell"><div class="card demo"><div class="eyebrow">Hero principle</div><div class="demo-title">Одна мысль.<br>Один объект.<br>Максимум воздуха.</div><p class="demo-copy">Крупная типографика, один кинематографичный визуальный акцент и короткий маршрут к действию.</p><div class="device"></div></div></div></section>
+<section id="system"><div class="shell"><div class="section-head"><h2>Визуальная система</h2><p>Правила должны быть достаточно конкретными, чтобы агент мог принять решение без дополнительных уточнений, но не превращать каждый проект в одинаковый шаблон.</p></div><div class="grid">
+<div class="card span6 type-demo"><div class="eyebrow">Typography</div><div class="display">Clarity<br>at scale.</div><div class="body">SF Pro Display, Inter или Geist. Крупные заголовки, отрицательный трекинг, короткие строки и спокойный основной текст.</div></div>
+<div class="card span6"><div class="eyebrow">Spacing rhythm</div><h3>Ритм 8 / 12 / 16 / 24 / 40 / 64 / 96</h3><p>Использовать ограниченную шкалу отступов. Близкие элементы группируются, независимые — получают заметно больше воздуха.</p><div class="spacing-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="card span12"><div class="eyebrow">Color</div><h3>Монохромная основа. Один управляемый акцент.</h3><div class="palette"><div class="swatch" style="background:#000;color:#fff">#000000</div><div class="swatch" style="background:#1d1d1f;color:#fff">#1D1D1F</div><div class="swatch" style="background:#86868b;color:#fff">#86868B</div><div class="swatch" style="background:#f5f5f7">#F5F5F7</div><div class="swatch" style="background:#0071e3;color:#fff">#0071E3</div></div></div>
+<div class="card span4"><div class="num">06</div><h3>Геометрия</h3><p>Крупные радиусы 20–40 px, строгие оси, повторяемые пропорции и невидимая сетка.</p></div>
+<div class="card span4"><div class="num">07</div><h3>Глубина</h3><p>Свет, полупрозрачность, мягкое размытие и слои. Не тяжёлые чёрные тени.</p></div>
+<div class="card span4"><div class="num">08</div><h3>Изображения</h3><p>Кинематографичный масштаб, натуральный свет, чистый силуэт, никакого ощущения фотостока.</p></div>
+<div class="card span4"><div class="num">09</div><h3>Иконки</h3><p>Простые, системные, с одинаковой толщиной линий. Без эмодзи и мультяшности.</p></div>
+<div class="card span4"><div class="num">10</div><h3>Компоненты</h3><p>Карточки воспринимаются как физические объекты; кнопки — тактильные, но сдержанные.</p></div>
+<div class="card span4"><div class="num">11</div><h3>Анимация</h3><p>Мягкая, инерционная, объясняет изменение состояния. Никогда не существует ради шоу.</p></div>
+</div></div></section>
+<section><div class="shell"><div class="section-head"><h2>Правильная сдержанность</h2><p>Главная ошибка при попытке сделать «на уровне лучших цифровых продуктов» — заменить ясность набором модных эффектов.</p></div><div class="do-dont"><div class="card good"><div class="label">Do</div><div class="mock"><div><strong>Simple.<br>Powerful.</strong><p>Один акцент и ясная иерархия.</p></div></div></div><div class="card bad"><div class="label">Avoid</div><div class="mock"><div><strong>ULTRA AI WOW</strong><p>Неон, свечение, градиенты и шум конкурируют друг с другом.</p><button>CLICK NOW!!!</button></div></div></div></div></div></section>
+<section><div class="shell"><div class="section-head"><h2>Чего избегать</h2><p>Эти приёмы допустимы только тогда, когда они решают конкретную задачу. По умолчанию агент должен считать их запрещёнными.</p></div><div class="grid">
+<div class="card span4"><h3>Эффекты ради эффектов</h3><p>Неон, glow, случайные частицы, бесконечный glassmorphism и агрессивный параллакс.</p></div>
+<div class="card span4"><h3>Dribbble UI</h3><p>Красивые, но непрактичные панели, мелкий текст, декоративные графики и непонятные действия.</p></div>
+<div class="card span4"><h3>AI-generated look</h3><p>Случайные градиенты, избыточные блики, псевдо-3D и визуал без единой арт-дирекции.</p></div>
+<div class="card span6"><h3>Перегруженная структура</h3><p>Не пытаться показать все преимущества, кейсы, цифры и CTA на первом экране. История раскрывается последовательно.</p></div>
+<div class="card span6"><h3>Слабая типографика</h3><p>Не использовать десять размеров, много насыщенностей, длинные строки, центрирование больших абзацев и декоративные шрифты.</p></div>
+</div></div></section>
+<section><div class="shell"><div class="section-head"><h2>Контроль качества</h2><p>Перед сдачей каждый экран должен пройти этот тест. Если хотя бы два пункта не выполнены, дизайн ещё не закончен.</p></div><div class="checklist">
+<div class="check"><div><strong>Есть ли один очевидный фокус?</strong><span>Пользователь понимает, куда смотреть в первые две секунды.</span></div></div>
+<div class="check"><div><strong>Можно ли удалить ещё один элемент?</strong><span>Если смысл не пострадает — удалить.</span></div></div>
+<div class="check"><div><strong>Достаточно ли воздуха?</strong><span>Блоки не выглядят сжатыми, даже если контента много.</span></div></div>
+<div class="check"><div><strong>Работает ли экран без цвета?</strong><span>Иерархия строится размером, композицией и контрастом, а не радугой.</span></div></div>
+<div class="check"><div><strong>Есть ли ощущение продукта?</strong><span>Интерфейс выглядит спроектированным и произведённым, а не просто нарисованным.</span></div></div>
+<div class="check"><div><strong>Могло бы это существовать в продукте мирового уровня?</strong><span>Оценивать ясность, композиционный ритм, цельность и качество исполнения, а не внешнее сходство с чужим продуктом.</span></div></div>
+</div></div></section>
+<section id="references"><div class="shell"><div class="section-head"><h2>Карта вдохновения</h2><p>Это не каталог для копирования. Каждый источник показывает отдельное качество: системность, типографику, продуктовый сторителлинг, глубину, движение или редакционный ритм.</p></div><div class="refs">
+<a class="ref source" href="https://m3.material.io/" target="_blank"><div class="site">Material Design · System</div><h3>Адаптивность и компонентная логика</h3><p>Пример того, как визуальные решения превращаются в масштабируемую систему компонентов, состояний и поведения.</p><div class="url">Открыть систему ↗</div></a>
+<a class="ref source" href="https://fluent2.microsoft.design/" target="_blank"><div class="site">Fluent 2 · System</div><h3>Свет, материалы и глубина</h3><p>Полезный источник для работы со слоями, цветом, доступностью и мягкой пространственной иерархией.</p><div class="url">Открыть систему ↗</div></a>
+<a class="ref linear" href="https://linear.app/" target="_blank"><div class="site">Linear · Product design</div><h3>Точная продуктовая плотность</h3><p>Тёмные поверхности, выверенная иерархия, сдержанная анимация и ощущение профессионального инструмента.</p><div class="url">Открыть сайт ↗</div></a>
+<a class="ref linear" href="https://linear.app/now/how-we-redesigned-the-linear-ui" target="_blank"><div class="site">Linear · Case study</div><h3>Системный редизайн интерфейса</h3><p>Разбор того, как цвет, контраст, компоненты и плотность объединяются в единый продуктовый язык.</p><div class="url">Открыть статью ↗</div></a>
+<a class="ref behance" href="https://vercel.com/" target="_blank"><div class="site">Vercel · Digital product</div><h3>Монохром, ритм и технологичность</h3><p>Пример сильной типографики, строгой геометрии и минимализма без потери характера.</p><div class="url">Открыть сайт ↗</div></a>
+<a class="ref behance" href="https://stripe.com/" target="_blank"><div class="site">Stripe · Product storytelling</div><h3>Сложное, объяснённое визуально</h3><p>Работа с цветом, диаграммами, глубиной и последовательным раскрытием сложного продукта.</p><div class="url">Открыть сайт ↗</div></a>
+<a class="ref" href="https://www.framer.com/" target="_blank"><div class="site">Framer · Motion and web</div><h3>Движение как часть композиции</h3><p>Референс для мягкой анимации, переходов, интерактивных hero-сцен и выразительной веб-типографики.</p><div class="url">Открыть сайт ↗</div></a>
+<a class="ref" href="https://www.behance.net/search/projects?search=editorial%20web%20design" target="_blank"><div class="site">Behance · Editorial selection</div><h3>Редакционная композиция</h3><p>Подборка для изучения модульных сеток, контраста масштаба, нестандартной верстки и арт-дирекции.</p><div class="url">Открыть подборку ↗</div></a>
+<a class="ref source" href="https://www.behance.net/search/projects?search=industrial%20design%20minimalism" target="_blank"><div class="site">Behance · Industrial design</div><h3>Форма, материал и честность объекта</h3><p>Референсы предметного дизайна: точные пропорции, минимум декоративности и выразительность материала.</p><div class="url">Открыть подборку ↗</div></a>
+<a class="ref source" href="https://www.behance.net/search/projects?search=architectural%20minimalism" target="_blank"><div class="site">Behance · Architecture</div><h3>Пространство, свет и пауза</h3><p>Архитектурные примеры для изучения негативного пространства, ритма, света и монументальной простоты.</p><div class="url">Открыть подборку ↗</div></a>
+</div></div></section>
+<section id="prompt"><div class="shell"><div class="section-head"><h2>Готовая инструкция агенту</h2><p>Этот блок можно вставлять в начало задачи для Cursor, Claude, ChatGPT или любого дизайн-агента.</p></div><div class="prompt"><pre>Используй визуальный язык Spatial Interface Language.
+
+Цель: создать премиальный цифровой продукт, который выглядит спокойным, точным и дорогим до чтения текста.
+
+Основные правила:
+- один доминирующий фокус на каждом экране;
+- крупная типографика, короткие формулировки и ясная иерархия;
+- много активного свободного пространства;
+- монохромная основа и не более одного управляемого акцентного цвета;
+- строгая сетка, повторяемые радиусы и шкала отступов;
+- мягкая глубина через свет, слои и blur, а не тяжёлые тени;
+- кинематографичные изображения без ощущения фотостока;
+- компоненты должны выглядеть произведёнными, а не декоративно нарисованными;
+- анимация только функциональная, плавная и инерционная;
+- каждый следующий блок раскрывает историю постепенно.
+
+Не использовать по умолчанию:
+неон, glow, шумные градиенты, чрезмерный glassmorphism, мультяшные иконки, emoji, тяжёлые тени, толстые рамки, декоративные графики, случайные 3D-объекты, перегруженный первый экран и типичный AI-generated look.
+
+Критерий качества:
+результат должен быть самостоятельным продуктом, в котором универсальные принципы ясности, ритма, пространства и внимания к деталям соединены в единую авторскую систему.</pre></div></div></section>
+</main>
+<footer class="footer"><div class="shell"><span>Spatial Interface Language · Design System v1.0</span><span>Alexander Lim · 2026</span></div></footer>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/switches.js"></script>
+</body></html>
